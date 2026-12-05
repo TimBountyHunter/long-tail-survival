@@ -1,50 +1,132 @@
 # Long Tail Survival — Solana launchpad survival dashboard
 
-CoinGecko Long Tail hackathon, Analytics / Data & Media track (Superteam Earn).
-Topic: share of new Solana listings still liquid after 7 / 30 days (the listing's own idea #1).
+CoinGecko Long Tail hackathon, **Analytics / Data & Media** track (Superteam Earn).
+Topic: share of new Solana listings still liquid after 7 / 30 days (the listing's
+own idea #1).
 
-## What is built so far (2026-12-04)
-- `collect.py` — snapshots GeckoTerminal Solana `new_pools` (free, no key) and computes a summary.
-- `index.html` — static dashboard reading `data/latest.json`.
-- `data/2026-12-04T051001Z.json` — first verified snapshot.
+**Live demo:** https://timbountyhunter.github.io/long-tail-survival/
+**Submission deadline:** 15 Dec 2026, 23:59 UTC (16 Dec 07:59 Beijing). Results 22 Dec.
 
-## Verified numbers (2026-12-04 13:10 Beijing, snapshot 05:10 UTC)
-- 178 unique pools in a 200-pool pull, created 05:01–05:09 UTC (about 8 minutes of launches — roughly 25 new pools/minute).
-- Median reserve $1,513; 71.9% with reserve > $1,000; 81.5% > $100.
-- DEX mix: pump.fun 135, pumpswap 17, meteora-damm-v2 13, meteora-dbc 10, others 3.
-- CoinGecko public API ping OK; GeckoTerminal new-pools endpoint OK.
+## Headline results (measured 5 Dec 2026)
 
-## Second snapshot (2026-12-04 17:07 Beijing, snapshot 09:07 UTC)
-- 145 unique pools, created 08:58–09:06 UTC; median reserve $1,506; 73.1% with reserve
-  > $1,000; 85.5% > $100; pump.fun 114 of 145. Consistent with the morning snapshot —
-  the "typical new launch" picture is stable across the day, which strengthens the
-  dashboard's baseline story even before the API key arrives.
-- `collect.py` now also refreshes `data/latest.json` on every run, so `index.html`
-  always shows the newest snapshot (previously `latest.json` was a manual copy of
-  the first snapshot and would have gone stale).
+- **The funnel is brutal:** ~19.4 new Solana pools per minute → ~838,000 launches
+  in November → **70 reached a CoinGecko listing (0.008%)**.
+- **Listed tokens don't die — they bleed:** 100% of the 50 listed November launches
+  we tracked still hold > $1,000 of liquidity, but the median token has lost
+  **~95% from its all-time high** (median price vs ATH: 5–6%).
+- **Older is thinner:** ~30-day cohort (launched 1–10 Nov, n=33) median reserve
+  $13,059; ~7-day cohort (launched 20–30 Nov, n=17) median reserve $17,373.
+- **Graduation:** most survivors' largest pool is now on pumpswap / Raydium, not
+  the pump.fun bonding curve.
+- **Live baseline:** newborn pools (Dec 4 snapshots) have median reserve ~$1,500
+  and ~72% hold > $1,000 at birth — the starting line every cohort begins from.
+
+![Dashboard overview](screenshots/dashboard-top.png)
+![Cohort comparison](screenshots/dashboard-cohorts.png)
+
+## What was built from 1 Dec 2026 onwards
+
+Everything in this repo is new for the hackathon (started 4 Dec 2026):
+
+- `collect.py` — daily GeckoTerminal Solana `new_pools` snapshots (free, no key),
+  refreshes `data/latest.json`, runs on a daily schedule.
+- `cohort_scan.py` — scans every CoinGecko-listed Solana token through the
+  CoinGecko Pro API onchain endpoint and records each token's first Solana pool
+  and current liquidity.
+- `analyze_cohorts.py` — builds the 7/30-day cohorts and `data/cohorts.json`.
+- `index.html` — the static dashboard (no backend, no build step).
+- `data/` — the two Dec 4 snapshots, `latest.json`, and `cohorts.json`.
+
+## Setup
+
+```bash
+git clone https://github.com/TimBountyHunter/long-tail-survival.git
+cd long-tail-survival
+cp .env.example .env   # then fill in your own CoinGecko Pro API key
+python3 collect.py     # refresh the live baseline snapshot (free, no key needed)
+python3 cohort_scan.py && python3 analyze_cohorts.py  # rebuild cohorts (needs key)
+```
+
+Open `index.html` in a browser, or serve the folder with any static server
+(e.g. `python3 -m http.server`). The live demo is GitHub Pages, served from
+`main`.
+
+## How CoinGecko API is used
+
+CoinGecko API data is the core of the product — every number on the dashboard
+comes from it:
+
+- **Pro API, onchain token pools** (`GET /onchain/networks/solana/tokens/{address}/pools`):
+  for each of 2,164 CoinGecko-listed Solana meme coins (plus 136 ecosystem
+  candidates), we fetch every Solana pool, take the earliest `pool_created_at`
+  as the launch date, and the largest pool's current `reserve_in_usd` as the
+  liquidity measure. This is what makes the 7/30-day cohorts possible — the
+  free new-pools feed only reaches ~2 days back.
+- **Pro API, coins markets** (`GET /coins/markets?category=solana-meme-coins` and
+  `solana-ecosystem`): market caps, current prices and all-time highs, used for
+  the price-vs-ATH drawdown and the cohort sampling frame.
+- **Pro API, coins list** (`GET /coins/list?include_platform=true`): maps
+  CoinGecko coin IDs to Solana mint addresses.
+- **GeckoTerminal, new pools** (`GET /networks/solana/new_pools`, free, no key):
+  the live baseline — the newest pools, their reserves and DEX mix, snapped
+  daily by `collect.py`.
+
+Analyst plan key (500k calls/month, 500 RPM) was claimed through the hackathon
+access form; the key is never committed (see `.gitignore`).
+
+## How Solana is used
+
+- All data is Solana onchain data: pools, reserves, DEXes (pump.fun, pumpswap,
+  Raydium, Meteora) and token launches on Solana, fetched through CoinGecko's
+  Solana onchain endpoints (`network = solana`).
+- Cohorts are defined by first Solana pool creation; survival is measured as
+  Solana pool liquidity in USD.
+- No wallet connection or transaction is needed — this is an analytics
+  dashboard, and the listing's FAQ confirms a static site calling the API is
+  fine.
+
+## Methodology & honest bias note
+
+- **Cohort definition:** a token belongs to a cohort when its first Solana pool
+  was created inside the launch window (~7-day: 20–30 Nov 2026, n=17; ~30-day:
+  1–10 Nov 2026, n=33). Windows are wider than exactly 7/30 days because
+  CoinGecko listing lags launch by days, so tokens launched in the last few days
+  are mostly not listed yet.
+- **Survival:** a token survives if its largest Solana pool still holds
+  reserve > $100 (any real liquidity) or > $1,000 (meaningful liquidity);
+  reserve < $1 counts as dead.
+- **Selection bias (read this first):** the sample is CoinGecko-listed tokens
+  only, and listing is a filter — a token needs traction to get listed. So 100%
+  survival among the listed is expected; the real filter is the funnel above
+  (0.008% get listed at all). The honest signal is what happens *after*
+  listing: the typical listed token is down ~95% from its peak. Tokenized
+  stocks, ETFs, stablecoins and basket tokens are excluded — this study tracks
+  permissionless launchpad listings.
+- **Reserve at launch is not observable retroactively**, so "then" is shown as
+  price vs all-time high instead of reserve then vs now.
+- **Next:** our own daily snapshots (running since 4 Dec) give a true 7-day
+  cohort from real launch data on 11 Dec — no listing filter, no lag. The
+  dashboard will show it when it lands.
 
 ## API key — configured 2026-12-05
-- Free Analyst API key received by email 2026-12-05 07:34 Beijing, saved in `.env` as `COINGECKO_API_KEY` (key value not recorded here). Analyst plan access until 31 December 2026. Next: use the key for 7/30-day historical cohorts via the Pro API (`https://pro-api.coingecko.com/api/v3`, header `x-cg-pro-api-key`).
 
-## Honest design constraint found today
-The free `new_pools` feed is a firehose (~25 pools/min). It cannot rebuild 7/30-day
-history retroactively — paging back a week would mean ~280k pools. So true 7/30-day
-cohort survival needs either (a) the free Analyst API key (form by 13 Dec 07:59 Beijing,
-https://tally.so/r/4arjxO — gives onchain megafilter + historical endpoints), or
-(b) daily snapshots starting now, which only yield a 7-day cohort by 11 Dec and no
-30-day cohort before the 16 Dec 07:59 Beijing submission deadline. The key is therefore
-on the critical path, not optional. The API form also asks for a Superteam Earn profile
-link — Tim registered on Superteam Earn on 2026-12-05 (https://superteam.fun/earn/t/timbountyhunter) and the form was submitted the same day.
+Free Analyst API key received by email 2026-12-05 07:34 Beijing, saved in
+`.env` as `COINGECKO_API_KEY` (key value not recorded here). Analyst plan access
+until 31 December 2026.
 
-## Still blocked / next steps
-1. GitHub push to TimBountyHunter — DONE 2026-12-05: logged in as TimBountyHunter (Tim entered device code 3116-91BC).
-2. Superteam Earn registration + API-key form (needs Tim's profile link; form asks country
-   of residence — final eligibility confirmation happens on submission).
-3. Key received 2026-12-05 — build 7/30-day cohorts from historical pool data, add charts,
-   demo video (≤3 min), README sections, screenshots, CoinGecko attribution, public repo,
-   live demo link. Submission deadline 16 Dec 07:59 Beijing; results 22 Dec.
-4. Prizes (Analytics track): $3,000 / $2,000 / $1,250 USDC for top 3; 4th/5th API plans only.
+## Prizes (Analytics track)
+
+$3,000 / $2,000 / $1,250 USDC for top 3 (each + 1-year Lite API plan);
+4th/5th API Analyst plans only, no cash.
+
+## Attribution
+
+Data: [CoinGecko](https://www.coingecko.com/) API (Pro, Analyst plan) and
+[GeckoTerminal](https://www.geckoterminal.com/) onchain data. Built for the
+CoinGecko Long Tail hackathon on
+[Superteam Earn](https://superteam.fun/earn/hackathon/long-tail).
 
 ## Run
+
 `python3 collect.py` — writes `data/<timestamp>Z.json` and prints the summary.
 Data: CoinGecko / GeckoTerminal. No wallet, no backend, no payment.

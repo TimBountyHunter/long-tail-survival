@@ -7,18 +7,48 @@ import json, datetime, statistics
 from collections import Counter, defaultdict
 
 RAW = 'data/cohort_raw.json'
+ECO_RAW = 'data/eco_raw.json'
 MARKETS = 'data/meme_markets.json'
+ECO_MARKETS = 'data/eco_markets.json'
 LATEST = 'data/latest.json'
 OUT = 'data/cohorts.json'
 MEASURED = datetime.datetime.now(datetime.timezone.utc)
 
+# Tokenized TradFi products, stablecoins and index/basket tokens are NOT
+# permissionless launchpad listings — excluded from the survival cohorts.
+EXCLUDE_IDS = {
+    'state-street-spdr-s-p-500-etf-trust-backpack-securities',
+    'direxion-daily-semi-bear-3x-etf-ondo-tokenized',
+    'invesco-qqq-trust-backpack-securities',
+    'blockchain-usd',
+    'basket-4',
+}
+
+# Listing lag means tokens launched in the last few days are mostly not listed
+# yet, so the honest windows are wider than exactly 7/30 days. Exact windows
+# and sample sizes are shown on the dashboard.
 WINDOWS = {
-    '7d': ('2026-11-27', '2026-11-29', '27–29 Nov 2026'),
-    '30d': ('2026-11-04', '2026-11-06', '4–6 Nov 2026'),
+    '7d': ('2026-11-20', '2026-11-30', '20–30 Nov 2026'),
+    '30d': ('2026-11-01', '2026-11-10', '1–10 Nov 2026'),
 }
 
 raw = json.load(open(RAW))
+try:
+    raw += json.load(open(ECO_RAW))
+except FileNotFoundError:
+    pass
+# Funnel count first: all November first-pools before the TradFi exclusion.
+nov_listed_total = sum(1 for r in raw if (r.get('earliest_pool_created_at') or '').startswith('2026-11'))
+seen = set()
+merged = []
+for r in raw:
+    if r['id'] in seen or r['id'] in EXCLUDE_IDS:
+        continue
+    seen.add(r['id'])
+    merged.append(r)
+raw = merged
 markets = {c['id']: c for c in json.load(open(MARKETS))}
+markets.update({c['id']: c for c in json.load(open(ECO_MARKETS))})
 
 def median(xs):
     return round(statistics.median(xs), 2) if xs else 0
@@ -86,13 +116,28 @@ for key, (lo, hi, label) in WINDOWS.items():
           'median_reserve=', stats['median_reserve_usd'])
 
 baseline = json.load(open(LATEST))['summary']
+# Funnel: how many November launches reached a CoinGecko listing at all.
+nov_all = nov_listed_total
+# New-pool rate from the latest snapshot window (pools per minute).
+import re
+rng = baseline['created_range']
+t0 = datetime.datetime.fromisoformat(rng[0].replace('Z', '+00:00'))
+t1 = datetime.datetime.fromisoformat(rng[1].replace('Z', '+00:00'))
+mins = max((t1 - t0).total_seconds() / 60, 1)
+pools_per_min = round(baseline['n_pools'] / mins, 1)
 out = {
     'generated_at_utc': MEASURED.isoformat(),
     'measured_at_utc': MEASURED.isoformat(),
-    'method': ('Cohorts = CoinGecko-listed Solana meme coins whose first Solana pool '
+    'method': ('Cohorts = CoinGecko-listed Solana tokens whose first Solana pool '
                'was created in the launch window (verified via CoinGecko Pro API '
                'onchain token pools endpoint). Survival = largest Solana pool reserve '
-               'now. Listing is a filter, so rates are an upper bound on all launches.'),
+               'now. Tokenized stocks/ETFs, stablecoins and basket tokens excluded. '
+               'Listing is a filter, so rates are an upper bound on all launches.'),
+    'funnel': {
+        'pools_per_min': pools_per_min,
+        'nov_launches_per_month_est': int(pools_per_min * 60 * 24 * 30),
+        'nov_listed_total': nov_all,
+    },
     'cohorts': cohorts,
     'baseline': {
         'n_pools': baseline['n_pools'],

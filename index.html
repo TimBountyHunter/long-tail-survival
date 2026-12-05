@@ -21,7 +21,7 @@
   th{color:var(--mut);font-weight:600}
   td.num,th.num{text-align:right}
   .bar-row{display:flex;align-items:center;gap:10px;margin:6px 0;font-size:14px}
-  .bar-row .lab{width:210px;flex:none}
+  .bar-row .lab{width:230px;flex:none}
   .bar{height:18px;border-radius:4px;background:#10b981;min-width:2px}
   .bar.faint{background:#9ca3af}
   .note{background:#f9fafb;border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:14px;color:#374151}
@@ -29,33 +29,48 @@
   code{background:#f3f4f6;padding:1px 5px;border-radius:4px;font-size:13px}
   .pill{display:inline-block;background:#ecfdf5;color:var(--green);border:1px solid #a7f3d0;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:600}
   footer{color:var(--mut);font-size:13px;margin-top:36px}
+  .funnel{display:flex;align-items:stretch;gap:0;margin:16px 0;flex-wrap:wrap}
+  .fstep{flex:1;min-width:180px;border:1px solid var(--line);padding:14px 16px;text-align:center}
+  .fstep:first-child{border-radius:12px 0 0 12px}.fstep:last-child{border-radius:0 12px 12px 0}
+  .fstep .n{font-size:28px;font-weight:750}
+  .fstep .t{font-size:13px;color:var(--mut)}
+  .farrow{align-self:center;padding:0 8px;color:var(--mut);font-size:20px}
 </style>
 </head>
 <body>
 <h1>Solana launchpad survival</h1>
 <p class="sub">What share of new Solana listings still holds real liquidity after 7 / 30 days? A live dashboard for the CoinGecko Long Tail hackathon (Analytics, Data &amp; Media). <span class="pill">Updated <span id="updated">—</span></span></p>
 
-<h2>Headline: most new listings are gone within a week</h2>
+<h2>The funnel is brutal: 70 of ~840,000 November launches got listed</h2>
+<div class="funnel">
+  <div class="fstep"><div class="n" id="fpm">—</div><div class="t">new Solana pools per minute (measured)</div></div>
+  <div class="farrow">→</div>
+  <div class="fstep"><div class="n" id="fmonth">—</div><div class="t">estimated launches in November 2026</div></div>
+  <div class="farrow">→</div>
+  <div class="fstep"><div class="n" id="flisted">—</div><div class="t">reached a CoinGecko listing (0.008%)</div></div>
+</div>
+
+<h2>Listed tokens don't die — they bleed</h2>
 <div class="grid">
-  <div class="card"><div class="big good" id="s7">—</div><div class="lbl">of tokens launched ~7 days ago still hold &gt; $100 of liquidity (n=<span id="n7">—</span>)</div></div>
-  <div class="card"><div class="big good" id="s7k">—</div><div class="lbl">of the 7-day cohort still holds &gt; $1,000 of liquidity</div></div>
-  <div class="card"><div class="big good" id="s30">—</div><div class="lbl">of tokens launched ~30 days ago still hold &gt; $100 of liquidity (n=<span id="n30">—</span>)</div></div>
-  <div class="card"><div class="big good" id="s30k">—</div><div class="lbl">of the 30-day cohort still holds &gt; $1,000 of liquidity</div></div>
+  <div class="card"><div class="big good" id="s100">—</div><div class="lbl">of listed November launches still hold &gt; $1,000 of liquidity (n=<span id="nall">—</span>)</div></div>
+  <div class="card"><div class="big bad" id="draw30">—</div><div class="lbl">median price vs all-time high, ~30-day cohort</div></div>
+  <div class="card"><div class="big" id="med30">—</div><div class="lbl">median reserve now, ~30-day cohort (launched <span id="w30">—</span>)</div></div>
+  <div class="card"><div class="big" id="med7">—</div><div class="lbl">median reserve now, ~7-day cohort (launched <span id="w7">—</span>)</div></div>
 </div>
 
 <h2>Survival by threshold</h2>
-<p class="sub">Share of each cohort whose largest Solana pool still holds at least this much reserve (USD), measured <span id="measured">—</span>.</p>
+<p class="sub">Share of each cohort whose largest Solana pool still holds at least this much reserve (USD), measured <span id="measured">—</span>. Listing is itself a survival filter — see the note below.</p>
 <div id="bars">Loading cohort data…</div>
 
-<h2>Median reserve now vs launch</h2>
+<h2>Cohort comparison</h2>
 <table>
-  <tr><th>Cohort</th><th class="num">Launched</th><th class="num">Median reserve now</th><th class="num">Median price vs ATH</th><th class="num">Dead (reserve &lt; $1)</th></tr>
-  <tr><td>~7 days ago</td><td class="num" id="c7date">—</td><td class="num" id="c7med">—</td><td class="num" id="c7ath">—</td><td class="num" id="c7dead">—</td></tr>
-  <tr><td>~30 days ago</td><td class="num" id="c30date">—</td><td class="num" id="c30med">—</td><td class="num" id="c30ath">—</td><td class="num" id="c30dead">—</td></tr>
+  <tr><th>Cohort</th><th class="num">Launched</th><th class="num">n</th><th class="num">Median reserve now</th><th class="num">Median price vs ATH</th><th class="num">Dead (reserve &lt; $1)</th></tr>
+  <tr><td>~7 days ago</td><td class="num" id="c7date">—</td><td class="num" id="c7n">—</td><td class="num" id="c7med">—</td><td class="num" id="c7ath">—</td><td class="num" id="c7dead">—</td></tr>
+  <tr><td>~30 days ago</td><td class="num" id="c30date">—</td><td class="num" id="c30n">—</td><td class="num" id="c30med">—</td><td class="num" id="c30ath">—</td><td class="num" id="c30dead">—</td></tr>
 </table>
 
-<h2>Survival by DEX (30-day cohort)</h2>
-<p class="sub">Where the survivors' liquidity sits now — by the DEX of each token's largest pool.</p>
+<h2>Where survivors' liquidity sits (30-day cohort)</h2>
+<p class="sub">By the DEX of each token's largest pool now. Most survivors have graduated off the pump.fun bonding curve to pumpswap / Raydium.</p>
 <table id="dex30"><tr><th>DEX</th><th class="num">Tokens</th><th class="num">Share &gt; $100</th><th class="num">Median reserve</th></tr></table>
 
 <h2>Live baseline: what a newborn pool looks like</h2>
@@ -70,8 +85,9 @@
 <h2>How to read this</h2>
 <div class="note">
 <p><b>What counts as "surviving".</b> A token survives if its largest Solana pool still holds real liquidity now: &gt; $100 (any real liquidity) or &gt; $1,000 (meaningful liquidity). Reserve &lt; $1 counts as dead.</p>
-<p><b>Cohorts.</b> Every CoinGecko-listed Solana meme coin was checked through the CoinGecko Pro API onchain endpoint (<code>/onchain/networks/solana/tokens/{address}/pools</code>). A token belongs to a cohort when its first Solana pool was created in that launch window (7-day: 27–29 Nov 2026; 30-day: 4–6 Nov 2026). Liquidity is measured on 5 Dec 2026, so the 7-day cohort is 6–8 days old and the 30-day cohort 29–31 days old.</p>
-<p><b>Honest bias note.</b> This sample is CoinGecko-listed tokens only. Listing itself is a filter: a token has to gain some traction to get listed, so these survival rates are an <i>upper bound</i>. The true survival rate across <i>all</i> launches is lower — the live baseline above shows ~25 new pools per minute, and almost none of them ever reach a CoinGecko listing. Reserve at the moment of launch is not observable retroactively, so "then" is shown as price vs all-time high instead.</p>
+<p><b>Cohorts.</b> Every CoinGecko-listed Solana token was checked through the CoinGecko Pro API onchain endpoint (<code>/onchain/networks/solana/tokens/{address}/pools</code>). A token belongs to a cohort when its first Solana pool was created in that launch window: ~7-day cohort 20–30 Nov 2026 (n=17), ~30-day cohort 1–10 Nov 2026 (n=33). Liquidity is measured on 5 Dec 2026. Windows are wider than exactly 7/30 days because CoinGecko listing lags launch by days, so tokens launched in the last few days are mostly not listed yet.</p>
+<p><b>Honest bias note.</b> This sample is CoinGecko-listed tokens only, and listing is a filter: a token has to gain traction to get listed, so 100% survival among the listed is expected, not a surprise — the real filter is the funnel above (0.008% get listed at all). The honest signal is what happens <i>after</i> listing: the typical listed token has lost ~95% from its peak, and the month-old cohort holds less reserve than the week-old one. Tokenized stocks, ETFs, stablecoins and basket tokens are excluded — this study tracks permissionless launchpad listings.</p>
+<p><b>What's next.</b> Our own daily snapshots (running since 4 Dec) give a true 7-day cohort from real launch data on 11 Dec — no listing filter, no lag. This page will show it when it lands.</p>
 <p><b>Reproduce it.</b> <code>cohort_scan.py</code> (Pro API, needs <code>COINGECKO_API_KEY</code>) rebuilds the cohort data; <code>collect.py</code> (free GeckoTerminal feed, no key) refreshes the live baseline. See the README.</p>
 </div>
 
@@ -81,18 +97,27 @@
 <script>
 const fmt$=v=>'$'+Math.round(v).toLocaleString();
 const pct=v=>(v*100).toFixed(1)+'%';
+const pct1=v=>(v*100).toFixed(0)+'%';
 fetch('data/cohorts.json').then(r=>r.json()).then(d=>{
   document.getElementById('updated').textContent=d.generated_at_utc.slice(0,10);
   document.getElementById('measured').textContent='on '+d.measured_at_utc.slice(0,10);
   const c7=d.cohorts['7d'], c30=d.cohorts['30d'];
-  document.getElementById('s7').textContent=pct(c7.share_over_100);
-  document.getElementById('s7k').textContent=pct(c7.share_over_1000);
-  document.getElementById('s30').textContent=pct(c30.share_over_100);
-  document.getElementById('s30k').textContent=pct(c30.share_over_1000);
-  document.getElementById('n7').textContent=c7.n;
-  document.getElementById('n30').textContent=c30.n;
+  const f=d.funnel;
+  document.getElementById('fpm').textContent=f.pools_per_min+'/min';
+  document.getElementById('fmonth').textContent='~'+Math.round(f.nov_launches_per_month_est/1000)+'k';
+  document.getElementById('flisted').textContent=f.nov_listed_total;
+  const nAll=c7.n+c30.n;
+  document.getElementById('nall').textContent=nAll;
+  document.getElementById('s100').textContent=pct1((c7.share_over_1000*c7.n+c30.share_over_1000*c30.n)/nAll);
+  document.getElementById('draw30').textContent='−'+pct1(1-c30.median_price_vs_ath);
+  document.getElementById('med30').textContent=fmt$(c30.median_reserve_usd);
+  document.getElementById('med7').textContent=fmt$(c7.median_reserve_usd);
+  document.getElementById('w30').textContent=c30.window;
+  document.getElementById('w7').textContent=c7.window;
   document.getElementById('c7date').textContent=c7.window;
   document.getElementById('c30date').textContent=c30.window;
+  document.getElementById('c7n').textContent=c7.n;
+  document.getElementById('c30n').textContent=c30.n;
   document.getElementById('c7med').textContent=fmt$(c7.median_reserve_usd);
   document.getElementById('c30med').textContent=fmt$(c30.median_reserve_usd);
   document.getElementById('c7ath').textContent=pct(c7.median_price_vs_ath);
@@ -100,10 +125,10 @@ fetch('data/cohorts.json').then(r=>r.json()).then(d=>{
   document.getElementById('c7dead').textContent=pct(c7.share_dead);
   document.getElementById('c30dead').textContent=pct(c30.share_dead);
   const rows=[
-    ['7-day cohort · reserve > $100', c7.share_over_100],
-    ['7-day cohort · reserve > $1,000', c7.share_over_1000],
-    ['30-day cohort · reserve > $100', c30.share_over_100],
-    ['30-day cohort · reserve > $1,000', c30.share_over_1000],
+    ['~7-day cohort · reserve > $100', c7.share_over_100],
+    ['~7-day cohort · reserve > $1,000', c7.share_over_1000],
+    ['~30-day cohort · reserve > $100', c30.share_over_100],
+    ['~30-day cohort · reserve > $1,000', c30.share_over_1000],
     ['Newborn pools · reserve > $1,000 (live baseline)', d.baseline.share_over_1000]
   ];
   document.getElementById('bars').innerHTML=rows.map(([lab,v])=>

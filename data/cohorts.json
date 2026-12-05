@@ -1,0 +1,504 @@
+{
+ "generated_at_utc": "2026-12-05T01:24:49.152127+00:00",
+ "measured_at_utc": "2026-12-05T01:24:49.152127+00:00",
+ "method": "Cohorts = CoinGecko-listed Solana tokens whose first Solana pool was created in the launch window (verified via CoinGecko Pro API onchain token pools endpoint). Survival = largest Solana pool reserve now. Tokenized stocks/ETFs, stablecoins and basket tokens excluded. Listing is a filter, so rates are an upper bound on all launches.",
+ "funnel": {
+  "pools_per_min": 19.4,
+  "nov_launches_per_month_est": 838080,
+  "nov_listed_total": 70
+ },
+ "cohorts": {
+  "7d": {
+   "n": 17,
+   "share_over_100": 1.0,
+   "share_over_1000": 1.0,
+   "share_dead": 0.0,
+   "median_reserve_usd": 17372.66,
+   "median_price_vs_ath": 0.06,
+   "by_dex": {
+    "raydium-clmm": {
+     "n": 1,
+     "share_over_100": 1.0,
+     "median_reserve_usd": 70541.18
+    },
+    "pumpswap": {
+     "n": 11,
+     "share_over_100": 1.0,
+     "median_reserve_usd": 17832.01
+    },
+    "raydium": {
+     "n": 2,
+     "share_over_100": 1.0,
+     "median_reserve_usd": 20745.05
+    },
+    "pump-fun": {
+     "n": 2,
+     "share_over_100": 1.0,
+     "median_reserve_usd": 5908.76
+    },
+    "meteora-damm-v2": {
+     "n": 1,
+     "share_over_100": 1.0,
+     "median_reserve_usd": 17372.66
+    }
+   },
+   "window": "20\u201330 Nov 2026",
+   "members": [
+    {
+     "id": "ronin-2",
+     "symbol": "ronin",
+     "created_at": "2026-11-21T17:52:05Z",
+     "max_reserve_usd": 70541.1779,
+     "max_pool_dex": "raydium-clmm",
+     "n_pools": 1
+    },
+    {
+     "id": "sai-2",
+     "symbol": "nsai",
+     "created_at": "2026-11-25T14:09:53Z",
+     "max_reserve_usd": 49553.0086,
+     "max_pool_dex": "pumpswap",
+     "n_pools": 3
+    },
+    {
+     "id": "jimmy-rustles",
+     "symbol": "jimmy",
+     "created_at": "2026-11-23T21:11:11Z",
+     "max_reserve_usd": 31557.7159,
+     "max_pool_dex": "pumpswap",
+     "n_pools": 20
+    },
+    {
+     "id": "delia",
+     "symbol": "delia",
+     "created_at": "2026-11-30T16:05:35Z",
+     "max_reserve_usd": 11987.0203,
+     "max_pool_dex": "pumpswap",
+     "n_pools": 17
+    },
+    {
+     "id": "moon-cat-2",
+     "symbol": "mcat",
+     "created_at": "2026-11-22T12:56:42Z",
+     "max_reserve_usd": 14428.7596,
+     "max_pool_dex": "raydium",
+     "n_pools": 9
+    },
+    {
+     "id": "chego",
+     "symbol": "chego",
+     "created_at": "2026-11-20T17:36:24Z",
+     "max_reserve_usd": 5956.8225,
+     "max_pool_dex": "pump-fun",
+     "n_pools": 6
+    },
+    {
+     "id": "crypto-of-thrones",
+     "symbol": "cot",
+     "created_at": "2026-11-20T21:35:05Z",
+     "max_reserve_usd": 124559.6559,
+     "max_pool_dex": "pumpswap",
+     "n_pools": 2
+    },
+    {
+     "id": "snowball-4",
+     "symbol": "snowball",
+     "created_at": "2026-11-25T18:22:09Z",
+     "max_reserve_usd": 27262.8724,
+     "max_pool_dex": "pumpswap",
+     "n_pools": 20
+    },
+    {
+     "id": "nothing-ever-happens",
+     "symbol": "chud",
+     "created_at": "2026-11-20T21:15:28Z",
+     "max_reserve_usd": 17832.0061,
+     "max_pool_dex": "pumpswap",
+     "n_pools": 20
+    },
+    {
+     "id": "huss",
+     "symbol": "huss",
+     "created_at": "2026-11-20T16:09:33Z",
+     "max_reserve_usd": 19272.1227,
+     "max_pool_dex": "pumpswap",
+     "n_pools": 14
+    },
+    {
+     "id": "sidoor",
+     "symbol": "sidoor",
+     "created_at": "2026-11-21T20:46:30Z",
+     "max_reserve_usd": 17372.6586,
+     "max_pool_dex": "meteora-damm-v2",
+     "n_pools": 20
+    },
+    {
+     "id": "steady",
+     "symbol": "steady",
+     "created_at": "2026-11-28T00:04:40Z",
+     "max_reserve_usd": 27061.3399,
+     "max_pool_dex": "raydium",
+     "n_pools": 20
+    },
+    {
+     "id": "singularity-3",
+     "symbol": "singularity",
+     "created_at": "2026-11-20T20:06:25Z",
+     "max_reserve_usd": 12788.1828,
+     "max_pool_dex": "pumpswap",
+     "n_pools": 20
+    },
+    {
+     "id": "split",
+     "symbol": "split",
+     "created_at": "2026-11-27T16:57:23Z",
+     "max_reserve_usd": 6418.6943,
+     "max_pool_dex": "pumpswap",
+     "n_pools": 17
+    },
+    {
+     "id": "zolana-2",
+     "symbol": "zol",
+     "created_at": "2026-11-20T04:02:41Z",
+     "max_reserve_usd": 4993.9667,
+     "max_pool_dex": "pumpswap",
+     "n_pools": 20
+    },
+    {
+     "id": "foam-trade",
+     "symbol": "foam",
+     "created_at": "2026-11-22T15:20:52Z",
+     "max_reserve_usd": 5860.6976,
+     "max_pool_dex": "pump-fun",
+     "n_pools": 12
+    },
+    {
+     "id": "duk-2",
+     "symbol": "duk",
+     "created_at": "2026-11-26T09:21:38Z",
+     "max_reserve_usd": 4106.8777,
+     "max_pool_dex": "pumpswap",
+     "n_pools": 7
+    }
+   ]
+  },
+  "30d": {
+   "n": 33,
+   "share_over_100": 1.0,
+   "share_over_1000": 1.0,
+   "share_dead": 0.0,
+   "median_reserve_usd": 13059.19,
+   "median_price_vs_ath": 0.05,
+   "by_dex": {
+    "pumpswap": {
+     "n": 14,
+     "share_over_100": 1.0,
+     "median_reserve_usd": 9556.21
+    },
+    "pump-fun": {
+     "n": 6,
+     "share_over_100": 1.0,
+     "median_reserve_usd": 7073.03
+    },
+    "raydium": {
+     "n": 9,
+     "share_over_100": 1.0,
+     "median_reserve_usd": 13752.32
+    },
+    "meteora-damm-v2": {
+     "n": 4,
+     "share_over_100": 1.0,
+     "median_reserve_usd": 17360.99
+    }
+   },
+   "window": "1\u201310 Nov 2026",
+   "members": [
+    {
+     "id": "universal-high-income-4",
+     "symbol": "uhi",
+     "created_at": "2026-11-04T23:09:06Z",
+     "max_reserve_usd": 43324.7085,
+     "max_pool_dex": "pumpswap",
+     "n_pools": 3
+    },
+    {
+     "id": "make-better-generation",
+     "symbol": "mbg",
+     "created_at": "2026-11-04T14:59:18Z",
+     "max_reserve_usd": 39466.3332,
+     "max_pool_dex": "pumpswap",
+     "n_pools": 6
+    },
+    {
+     "id": "a-meme-dog",
+     "symbol": "amd",
+     "created_at": "2026-11-03T21:30:37Z",
+     "max_reserve_usd": 37405.4186,
+     "max_pool_dex": "pumpswap",
+     "n_pools": 20
+    },
+    {
+     "id": "trump-wars",
+     "symbol": "trumpwars",
+     "created_at": "2026-11-02T02:20:00Z",
+     "max_reserve_usd": 20264.6623,
+     "max_pool_dex": "pumpswap",
+     "n_pools": 20
+    },
+    {
+     "id": "duh-2",
+     "symbol": "duh",
+     "created_at": "2026-11-10T10:01:38Z",
+     "max_reserve_usd": 18282.2009,
+     "max_pool_dex": "pump-fun",
+     "n_pools": 20
+    },
+    {
+     "id": "stonks-10",
+     "symbol": "stonks",
+     "created_at": "2026-11-03T17:23:45Z",
+     "max_reserve_usd": 26665.8234,
+     "max_pool_dex": "raydium",
+     "n_pools": 16
+    },
+    {
+     "id": "capycoin-2",
+     "symbol": "capy",
+     "created_at": "2026-11-02T19:00:27Z",
+     "max_reserve_usd": 15797.0298,
+     "max_pool_dex": "raydium",
+     "n_pools": 8
+    },
+    {
+     "id": "mogmas",
+     "symbol": "mogmas",
+     "created_at": "2026-11-03T11:43:41Z",
+     "max_reserve_usd": 5121.3065,
+     "max_pool_dex": "pumpswap",
+     "n_pools": 11
+    },
+    {
+     "id": "chad-7",
+     "symbol": "chad",
+     "created_at": "2026-11-01T15:44:14Z",
+     "max_reserve_usd": 13059.1896,
+     "max_pool_dex": "raydium",
+     "n_pools": 9
+    },
+    {
+     "id": "hamster-2",
+     "symbol": "hamster",
+     "created_at": "2026-11-02T22:20:54Z",
+     "max_reserve_usd": 12869.2047,
+     "max_pool_dex": "raydium",
+     "n_pools": 3
+    },
+    {
+     "id": "max-3",
+     "symbol": "max",
+     "created_at": "2026-11-09T15:17:39Z",
+     "max_reserve_usd": 7518.1352,
+     "max_pool_dex": "pump-fun",
+     "n_pools": 20
+    },
+    {
+     "id": "creamcoin",
+     "symbol": "cream",
+     "created_at": "2026-11-07T15:16:23Z",
+     "max_reserve_usd": 4077.0436,
+     "max_pool_dex": "meteora-damm-v2",
+     "n_pools": 3
+    },
+    {
+     "id": "what-if-4",
+     "symbol": "wif",
+     "created_at": "2026-11-01T02:33:36Z",
+     "max_reserve_usd": 2824.0726,
+     "max_pool_dex": "pumpswap",
+     "n_pools": 20
+    },
+    {
+     "id": "movember",
+     "symbol": "movember",
+     "created_at": "2026-11-01T20:38:34Z",
+     "max_reserve_usd": 2327.1548,
+     "max_pool_dex": "pumpswap",
+     "n_pools": 20
+    },
+    {
+     "id": "boxing-cat",
+     "symbol": "boxcat",
+     "created_at": "2026-11-10T17:03:06Z",
+     "max_reserve_usd": 2595.1745,
+     "max_pool_dex": "pumpswap",
+     "n_pools": 20
+    },
+    {
+     "id": "chill",
+     "symbol": "chill",
+     "created_at": "2026-11-06T17:19:31Z",
+     "max_reserve_usd": 2149.8749,
+     "max_pool_dex": "pumpswap",
+     "n_pools": 4
+    },
+    {
+     "id": "rings",
+     "symbol": "rings",
+     "created_at": "2026-11-10T19:09:10Z",
+     "max_reserve_usd": 101478.2128,
+     "max_pool_dex": "meteora-damm-v2",
+     "n_pools": 20
+    },
+    {
+     "id": "higher-fun",
+     "symbol": "high",
+     "created_at": "2026-11-03T17:08:56Z",
+     "max_reserve_usd": 26808.9194,
+     "max_pool_dex": "raydium",
+     "n_pools": 20
+    },
+    {
+     "id": "bb84",
+     "symbol": "bb84",
+     "created_at": "2026-11-07T15:59:16Z",
+     "max_reserve_usd": 27617.0945,
+     "max_pool_dex": "raydium",
+     "n_pools": 3
+    },
+    {
+     "id": "payday-2",
+     "symbol": "payday",
+     "created_at": "2026-11-09T18:57:11Z",
+     "max_reserve_usd": 24000.7062,
+     "max_pool_dex": "pumpswap",
+     "n_pools": 20
+    },
+    {
+     "id": "wealth-coin",
+     "symbol": "wealth",
+     "created_at": "2026-11-05T15:04:33Z",
+     "max_reserve_usd": 13991.1102,
+     "max_pool_dex": "pumpswap",
+     "n_pools": 19
+    },
+    {
+     "id": "uav",
+     "symbol": "uav",
+     "created_at": "2026-11-04T14:45:58Z",
+     "max_reserve_usd": 16465.7327,
+     "max_pool_dex": "pumpswap",
+     "n_pools": 20
+    },
+    {
+     "id": "memeputer-2",
+     "symbol": "memeputer",
+     "created_at": "2026-11-04T21:51:32Z",
+     "max_reserve_usd": 15792.3363,
+     "max_pool_dex": "meteora-damm-v2",
+     "n_pools": 3
+    },
+    {
+     "id": "floatfuse",
+     "symbol": "fuse",
+     "created_at": "2026-11-06T20:22:16Z",
+     "max_reserve_usd": 13752.3174,
+     "max_pool_dex": "raydium",
+     "n_pools": 5
+    },
+    {
+     "id": "fair-2",
+     "symbol": "fair",
+     "created_at": "2026-11-09T18:32:12Z",
+     "max_reserve_usd": 5824.6679,
+     "max_pool_dex": "raydium",
+     "n_pools": 13
+    },
+    {
+     "id": "george",
+     "symbol": "george",
+     "created_at": "2026-11-04T18:02:12Z",
+     "max_reserve_usd": 4773.4113,
+     "max_pool_dex": "pumpswap",
+     "n_pools": 20
+    },
+    {
+     "id": "inu-5",
+     "symbol": "inu",
+     "created_at": "2026-11-05T01:05:45Z",
+     "max_reserve_usd": 6627.9295,
+     "max_pool_dex": "pump-fun",
+     "n_pools": 20
+    },
+    {
+     "id": "elysion",
+     "symbol": "elysion pad",
+     "created_at": "2026-11-07T14:29:54Z",
+     "max_reserve_usd": 11028.1861,
+     "max_pool_dex": "pump-fun",
+     "n_pools": 17
+    },
+    {
+     "id": "just-stealth-it",
+     "symbol": "stealth",
+     "created_at": "2026-11-02T00:02:50Z",
+     "max_reserve_usd": 4014.4921,
+     "max_pool_dex": "pump-fun",
+     "n_pools": 20
+    },
+    {
+     "id": "rambo",
+     "symbol": "rambo",
+     "created_at": "2026-11-03T14:49:14Z",
+     "max_reserve_usd": 6311.6997,
+     "max_pool_dex": "pump-fun",
+     "n_pools": 5
+    },
+    {
+     "id": "stoke",
+     "symbol": "stoke",
+     "created_at": "2026-11-08T16:44:55Z",
+     "max_reserve_usd": 3733.0537,
+     "max_pool_dex": "raydium",
+     "n_pools": 4
+    },
+    {
+     "id": "sol-village",
+     "symbol": "solv",
+     "created_at": "2026-11-05T12:57:15Z",
+     "max_reserve_usd": 2419.8814,
+     "max_pool_dex": "pumpswap",
+     "n_pools": 4
+    },
+    {
+     "id": "aurum-network",
+     "symbol": "aun",
+     "created_at": "2026-11-08T12:45:19Z",
+     "max_reserve_usd": 18929.6404,
+     "max_pool_dex": "meteora-damm-v2",
+     "n_pools": 3
+    }
+   ]
+  }
+ },
+ "baseline": {
+  "n_pools": 139,
+  "median_reserve_usd": 1296.6156,
+  "share_over_1000": 0.698,
+  "share_over_100": 0.806,
+  "dex_breakdown": {
+   "pump-fun": 103,
+   "pumpswap": 12,
+   "meteora-dbc": 11,
+   "meteora-damm-v2": 8,
+   "letsbonk-fun": 1,
+   "meteora-dlmm-pro": 1,
+   "bags-fm": 1,
+   "stonkfun": 1,
+   "raydium-launchlab": 1
+  },
+  "created_range": [
+   "2026-12-05T01:07:41Z",
+   "2026-12-05T01:14:50Z"
+  ]
+ }
+}

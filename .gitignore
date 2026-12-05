@@ -8,3 +8,5 @@ __pycache__/
 data/meme_markets.json
 data/cohort_raw.json
 data/eco_markets.json
+# Demo video intermediates (large, regenerable with video/build.sh)
+video/

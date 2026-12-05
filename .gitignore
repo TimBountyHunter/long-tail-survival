@@ -1,0 +1,9 @@
+# Secrets — never commit real keys
+.env
+*.env
+__pycache__/
+*.pyc
+.DS_Store
+# Large regenerable intermediates (rebuild with cohort_scan.py)
+data/meme_markets.json
+data/cohort_raw.json

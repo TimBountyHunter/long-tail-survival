@@ -1,0 +1,2455 @@
+{
+  "summary": {
+    "fetched_at_utc": "2026-12-07T01:15:39.371578+00:00",
+    "n_pools": 143,
+    "median_reserve_usd": 1430.329,
+    "share_reserve_over_1000": 0.678,
+    "share_reserve_over_100": 0.846,
+    "share_with_h24_trades": 1.0,
+    "dex_breakdown": {
+      "pump-fun": 122,
+      "pumpswap": 6,
+      "meteora-damm-v2": 6,
+      "meteora-dbc": 6,
+      "meteora-dlmm-pro": 2,
+      "fluxbeam": 1
+    },
+    "created_range": [
+      "2026-12-07T01:09:02Z",
+      "2026-12-07T01:14:22Z"
+    ]
+  },
+  "pools": [
+    {
+      "pool": "solana_8aTYSpSp8Zyw2FN2napMeiWuZEySKe7jKPpvGzH5zue7",
+      "name": "Solaner / BITCOINER",
+      "address": "8aTYSpSp8Zyw2FN2napMeiWuZEySKe7jKPpvGzH5zue7",
+      "created_at": "2026-12-07T01:14:22Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1749.67626842239,
+      "fdv_usd": 2218.871503,
+      "tx_h24": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "unique_traders": 1
+      },
+      "vol_h24_usd": 17.1256033898
+    },
+    {
+      "pool": "solana_6UUsrm85M8Dxk4rbCoq4KGwN5UoP9A1hdGHuN29JgRbC",
+      "name": "TAKEOVER / SOL",
+      "address": "6UUsrm85M8Dxk4rbCoq4KGwN5UoP9A1hdGHuN29JgRbC",
+      "created_at": "2026-12-07T01:14:22Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1292.38641015874,
+      "fdv_usd": 1629.1801368192,
+      "tx_h24": {
+        "buys": 0,
+        "sells": 1,
+        "buyers": 0,
+        "sellers": 1,
+        "unique_traders": 1
+      },
+      "vol_h24_usd": 1.396247969e-06
+    },
+    {
+      "pool": "solana_HeMgD7Y4szAUkSuhPhb9wUA65bwWYvTmdByv4v7zSAem",
+      "name": "Fox / SOL",
+      "address": "HeMgD7Y4szAUkSuhPhb9wUA65bwWYvTmdByv4v7zSAem",
+      "created_at": "2026-12-07T01:14:19Z",
+      "dex": "pump-fun",
+      "reserve_usd": 995.900003998652,
+      "fdv_usd": 2508.236384,
+      "tx_h24": {
+        "buys": 2,
+        "sells": 1,
+        "buyers": 1,
+        "sellers": 1,
+        "unique_traders": 2
+      },
+      "vol_h24_usd": 10.4396194015
+    },
+    {
+      "pool": "solana_5Zsy8YheXpouJ4dxqCftZW1nRsm24rDBUF65R5HL3Ekp",
+      "name": "zamdane / SOL",
+      "address": "5Zsy8YheXpouJ4dxqCftZW1nRsm24rDBUF65R5HL3Ekp",
+      "created_at": "2026-12-07T01:14:15Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1319.48945234313,
+      "fdv_usd": 1663.7113221507,
+      "tx_h24": {
+        "buys": 0,
+        "sells": 1,
+        "buyers": 0,
+        "sellers": 1,
+        "unique_traders": 1
+      },
+      "vol_h24_usd": 1.638539372e-06
+    },
+    {
+      "pool": "solana_ErAP4TYk59gk5yPF7VZeN1AktbPnYa1zygb7s8fqynFK",
+      "name": "mark / USDC",
+      "address": "ErAP4TYk59gk5yPF7VZeN1AktbPnYa1zygb7s8fqynFK",
+      "created_at": "2026-12-07T01:14:14Z",
+      "dex": "pump-fun",
+      "reserve_usd": 581.589781207445,
+      "fdv_usd": 2901.968658,
+      "tx_h24": {
+        "buys": 5,
+        "sells": 5,
+        "buyers": 4,
+        "sellers": 1,
+        "unique_traders": 4
+      },
+      "vol_h24_usd": 26.785472842
+    },
+    {
+      "pool": "solana_CgTFEphKbjswnWrPHY9H4jVmL2DizfFduNEEDfVEzebp",
+      "name": "frosty / SOL",
+      "address": "CgTFEphKbjswnWrPHY9H4jVmL2DizfFduNEEDfVEzebp",
+      "created_at": "2026-12-07T01:14:03Z",
+      "dex": "pump-fun",
+      "reserve_usd": 2389.2379,
+      "fdv_usd": 5724.263408,
+      "tx_h24": {
+        "buys": 13,
+        "sells": 15,
+        "buyers": 4,
+        "sellers": 4,
+        "unique_traders": 4
+      },
+      "vol_h24_usd": 40.0484774927
+    },
+    {
+      "pool": "solana_8LcT363xfCqvyFmNvqsTtkq8XwmpZcg5niLqpfs5nyNb",
+      "name": "Dog Think / SOL",
+      "address": "8LcT363xfCqvyFmNvqsTtkq8XwmpZcg5niLqpfs5nyNb",
+      "created_at": "2026-12-07T01:13:58Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1463.8622,
+      "fdv_usd": 3692.237476,
+      "tx_h24": {
+        "buys": 5,
+        "sells": 2,
+        "buyers": 2,
+        "sellers": 2,
+        "unique_traders": 2
+      },
+      "vol_h24_usd": 43.9100900887
+    },
+    {
+      "pool": "solana_55mMfk378bRvotiw3Dv2iE7JvhbA3cnJ7aPfAgHm7Tvv",
+      "name": "SQL / SOL",
+      "address": "55mMfk378bRvotiw3Dv2iE7JvhbA3cnJ7aPfAgHm7Tvv",
+      "created_at": "2026-12-07T01:13:57Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1548.3341,
+      "fdv_usd": 1978.727286,
+      "tx_h24": {
+        "buys": 5,
+        "sells": 9,
+        "buyers": 5,
+        "sellers": 7,
+        "unique_traders": 9
+      },
+      "vol_h24_usd": 1654.818139027
+    },
+    {
+      "pool": "solana_7DxjWCBHJfKk4JVNnhpiEWvX3UA2eeUCLoavweVCqArW",
+      "name": "BLACC / SOL",
+      "address": "7DxjWCBHJfKk4JVNnhpiEWvX3UA2eeUCLoavweVCqArW",
+      "created_at": "2026-12-07T01:13:57Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1498.8685,
+      "fdv_usd": 2584.18113,
+      "tx_h24": {
+        "buys": 10,
+        "sells": 9,
+        "buyers": 3,
+        "sellers": 3,
+        "unique_traders": 3
+      },
+      "vol_h24_usd": 79.9131394114
+    },
+    {
+      "pool": "solana_Ajj2RZdHCq3MAhTTCUm3if6a8rdTyLcbU5ZSddGEU2uR",
+      "name": "B / SOL",
+      "address": "Ajj2RZdHCq3MAhTTCUm3if6a8rdTyLcbU5ZSddGEU2uR",
+      "created_at": "2026-12-07T01:13:57Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1733.7696,
+      "fdv_usd": 4376.354588,
+      "tx_h24": {
+        "buys": 4,
+        "sells": 3,
+        "buyers": 2,
+        "sellers": 2,
+        "unique_traders": 3
+      },
+      "vol_h24_usd": 16.1274509624
+    },
+    {
+      "pool": "solana_2k7EzMAo34anHzm2Lm9V4ScMN2n7gjDgVr76Wew1cWqJ",
+      "name": "SOLAINER / SOL",
+      "address": "2k7EzMAo34anHzm2Lm9V4ScMN2n7gjDgVr76Wew1cWqJ",
+      "created_at": "2026-12-07T01:13:55Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1393.7556,
+      "fdv_usd": 1756.675419,
+      "tx_h24": {
+        "buys": 4,
+        "sells": 2,
+        "buyers": 3,
+        "sellers": 2,
+        "unique_traders": 3
+      },
+      "vol_h24_usd": 1025.0856366884
+    },
+    {
+      "pool": "solana_BXbnhWAHDTrUhJScPWNxX4zQVmasBryG7aHF1D3yVuE6",
+      "name": "SOLAINER / SOL",
+      "address": "BXbnhWAHDTrUhJScPWNxX4zQVmasBryG7aHF1D3yVuE6",
+      "created_at": "2026-12-07T01:13:54Z",
+      "dex": "pump-fun",
+      "reserve_usd": 2544.321,
+      "fdv_usd": 3241.445592,
+      "tx_h24": {
+        "buys": 80,
+        "sells": 59,
+        "buyers": 63,
+        "sellers": 36,
+        "unique_traders": 63
+      },
+      "vol_h24_usd": 5509.5648918284
+    },
+    {
+      "pool": "solana_E8r27fJhjNz7Eub57ryLFHFRVHDA9bybhMT1YgYxSUmH",
+      "name": "BITCOINER / SOL",
+      "address": "E8r27fJhjNz7Eub57ryLFHFRVHDA9bybhMT1YgYxSUmH",
+      "created_at": "2026-12-07T01:13:52Z",
+      "dex": "pumpswap",
+      "reserve_usd": 11538.9392,
+      "fdv_usd": 31885.82365,
+      "tx_h24": {
+        "buys": 64,
+        "sells": 18,
+        "buyers": 63,
+        "sellers": 14,
+        "unique_traders": 67
+      },
+      "vol_h24_usd": 1041.039288406
+    },
+    {
+      "pool": "solana_BMPDWZTTpXogXQCzoS2UAupD5nEChbmMwymXnmW69rYG",
+      "name": "WORTHLESS / SOL",
+      "address": "BMPDWZTTpXogXQCzoS2UAupD5nEChbmMwymXnmW69rYG",
+      "created_at": "2026-12-07T01:13:46Z",
+      "dex": "pump-fun",
+      "reserve_usd": 204.1804,
+      "fdv_usd": 504.8343392,
+      "tx_h24": {
+        "buys": 8,
+        "sells": 10,
+        "buyers": 4,
+        "sellers": 2,
+        "unique_traders": 4
+      },
+      "vol_h24_usd": 45.3357047129
+    },
+    {
+      "pool": "solana_7KSm6gg8wxzrJ7b4zzqN63sVQdfnUcU1oLfHmpTNEW4F",
+      "name": "BITCOINER / SOL",
+      "address": "7KSm6gg8wxzrJ7b4zzqN63sVQdfnUcU1oLfHmpTNEW4F",
+      "created_at": "2026-12-07T01:13:46Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1346.3829,
+      "fdv_usd": 3393.18709,
+      "tx_h24": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "unique_traders": 1
+      },
+      "vol_h24_usd": 0.9440897091
+    },
+    {
+      "pool": "solana_8mEnM9WihUMR42Szc3QBvWmaei6vfh6Gc6S5eVKczVgK",
+      "name": "BITCOINER / SOL",
+      "address": "8mEnM9WihUMR42Szc3QBvWmaei6vfh6Gc6S5eVKczVgK",
+      "created_at": "2026-12-07T01:13:45Z",
+      "dex": "pumpswap",
+      "reserve_usd": 14722.1017,
+      "fdv_usd": 82322.19632,
+      "tx_h24": {
+        "buys": 252,
+        "sells": 125,
+        "buyers": 206,
+        "sellers": 89,
+        "unique_traders": 213
+      },
+      "vol_h24_usd": 23769.3603497848
+    },
+    {
+      "pool": "solana_DVqVKzPQortbgfw9DyHzASHwGf3L6wWyZk3PgGS2HyNa",
+      "name": "FIRST / SOL",
+      "address": "DVqVKzPQortbgfw9DyHzASHwGf3L6wWyZk3PgGS2HyNa",
+      "created_at": "2026-12-07T01:13:45Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1335.449,
+      "fdv_usd": 1684.1097356004,
+      "tx_h24": {
+        "buys": 0,
+        "sells": 1,
+        "buyers": 0,
+        "sellers": 1,
+        "unique_traders": 1
+      },
+      "vol_h24_usd": 1.57680559e-06
+    },
+    {
+      "pool": "solana_D6QGXoHmtQuXLJRJLRKENpWkYY1LobcDo91P4V5xEFZb",
+      "name": "bamboza / SOL",
+      "address": "D6QGXoHmtQuXLJRJLRKENpWkYY1LobcDo91P4V5xEFZb",
+      "created_at": "2026-12-07T01:13:40Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1488.9532,
+      "fdv_usd": 4220.963338,
+      "tx_h24": {
+        "buys": 7,
+        "sells": 4,
+        "buyers": 2,
+        "sellers": 1,
+        "unique_traders": 2
+      },
+      "vol_h24_usd": 9.024696508
+    },
+    {
+      "pool": "solana_qaaew7DYLEVQWoE8ixfp7BXJthTVFMfNNUSxFjScxPN",
+      "name": "BITCOINER / SOL",
+      "address": "qaaew7DYLEVQWoE8ixfp7BXJthTVFMfNNUSxFjScxPN",
+      "created_at": "2026-12-07T01:13:39Z",
+      "dex": "meteora-damm-v2",
+      "reserve_usd": 1.3475,
+      "fdv_usd": 31294.04522,
+      "tx_h24": {
+        "buys": 8,
+        "sells": 2,
+        "buyers": 7,
+        "sellers": 2,
+        "unique_traders": 8
+      },
+      "vol_h24_usd": 0.7760078722
+    },
+    {
+      "pool": "solana_C7axexX4fb1N2Zk2Fjz8t159JgdEdUYJeYLoyapyHSqW",
+      "name": "BITCOINER / SOL",
+      "address": "C7axexX4fb1N2Zk2Fjz8t159JgdEdUYJeYLoyapyHSqW",
+      "created_at": "2026-12-07T01:13:39Z",
+      "dex": "meteora-dbc",
+      "reserve_usd": 0.0,
+      "fdv_usd": 0.1517268097,
+      "tx_h24": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "unique_traders": 1
+      },
+      "vol_h24_usd": 0.0301939691
+    },
+    {
+      "pool": "solana_C2gh23fyZeHfiGm2mXNabQApr38Fa7We9b8GPK5PHgLV",
+      "name": "BTC / SOL",
+      "address": "C2gh23fyZeHfiGm2mXNabQApr38Fa7We9b8GPK5PHgLV",
+      "created_at": "2026-12-07T01:13:38Z",
+      "dex": "pump-fun",
+      "reserve_usd": 23.5449,
+      "fdv_usd": 202.1328732,
+      "tx_h24": {
+        "buys": 55,
+        "sells": 61,
+        "buyers": 17,
+        "sellers": 16,
+        "unique_traders": 18
+      },
+      "vol_h24_usd": 390.4236909607
+    },
+    {
+      "pool": "solana_52E8jbx3i8McwFvqNEiqSp2x6wG6A9wApmoH1Jmc8FBH",
+      "name": "PROMPTCEL / OPENAI",
+      "address": "52E8jbx3i8McwFvqNEiqSp2x6wG6A9wApmoH1Jmc8FBH",
+      "created_at": "2026-12-07T01:13:37Z",
+      "dex": "pump-fun",
+      "reserve_usd": 2508.8253,
+      "fdv_usd": 3162.811819,
+      "tx_h24": {
+        "buys": 1,
+        "sells": 1,
+        "buyers": 1,
+        "sellers": 1,
+        "unique_traders": 1
+      },
+      "vol_h24_usd": 233.2004301934
+    },
+    {
+      "pool": "solana_639D71r6VowjaWqGaHmXqVJLYhcaZMWCgsv6H7193pNz",
+      "name": "BITCOINER / SOL",
+      "address": "639D71r6VowjaWqGaHmXqVJLYhcaZMWCgsv6H7193pNz",
+      "created_at": "2026-12-07T01:13:36Z",
+      "dex": "meteora-damm-v2",
+      "reserve_usd": 2.0383,
+      "fdv_usd": 81282.53098,
+      "tx_h24": {
+        "buys": 15,
+        "sells": 3,
+        "buyers": 11,
+        "sellers": 2,
+        "unique_traders": 12
+      },
+      "vol_h24_usd": 1.6611754607
+    },
+    {
+      "pool": "solana_2eaQHmzazV2W5rDWf7w91rmwujLKepGrRASovWuXh3u7",
+      "name": "BITCOINER / SOL",
+      "address": "2eaQHmzazV2W5rDWf7w91rmwujLKepGrRASovWuXh3u7",
+      "created_at": "2026-12-07T01:13:36Z",
+      "dex": "meteora-dbc",
+      "reserve_usd": 0.0,
+      "fdv_usd": 0.1517268092,
+      "tx_h24": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "unique_traders": 1
+      },
+      "vol_h24_usd": 0.03019396898
+    },
+    {
+      "pool": "solana_8LTEJ4Khg6seSsUGRqmdp1JGr4J6Hogao6eMa5cWPCTV",
+      "name": "SHITCOIN / BITCOINER",
+      "address": "8LTEJ4Khg6seSsUGRqmdp1JGr4J6Hogao6eMa5cWPCTV",
+      "created_at": "2026-12-07T01:13:36Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1778.4195,
+      "fdv_usd": 2243.083065,
+      "tx_h24": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "unique_traders": 1
+      },
+      "vol_h24_usd": 4.5864275203
+    },
+    {
+      "pool": "solana_CTaSu1VuwfJrVkTDgADZziXMra2DFTLEZneFgpG4ujDF",
+      "name": "XDRK / SOL",
+      "address": "CTaSu1VuwfJrVkTDgADZziXMra2DFTLEZneFgpG4ujDF",
+      "created_at": "2026-12-07T01:13:34Z",
+      "dex": "pump-fun",
+      "reserve_usd": 921.486,
+      "fdv_usd": 2322.607788,
+      "tx_h24": {
+        "buys": 10,
+        "sells": 11,
+        "buyers": 3,
+        "sellers": 3,
+        "unique_traders": 3
+      },
+      "vol_h24_usd": 57.1285035419
+    },
+    {
+      "pool": "solana_3K2oCdwRtHkaPZw1CW24VNTrciavx2y6mcDCcDCgBEMz",
+      "name": "snoopy / SOL",
+      "address": "3K2oCdwRtHkaPZw1CW24VNTrciavx2y6mcDCcDCgBEMz",
+      "created_at": "2026-12-07T01:13:33Z",
+      "dex": "pump-fun",
+      "reserve_usd": 348.8499,
+      "fdv_usd": 961.0192144,
+      "tx_h24": {
+        "buys": 25,
+        "sells": 23,
+        "buyers": 3,
+        "sellers": 1,
+        "unique_traders": 3
+      },
+      "vol_h24_usd": 69.3087884539
+    },
+    {
+      "pool": "solana_BtBaRNNYHjMjPt83ngtBGLYY1FKDSUWZuhsLMsxJJJxU",
+      "name": "BLACC / SOL",
+      "address": "BtBaRNNYHjMjPt83ngtBGLYY1FKDSUWZuhsLMsxJJJxU",
+      "created_at": "2026-12-07T01:13:33Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1333.1228,
+      "fdv_usd": 3366.133036,
+      "tx_h24": {
+        "buys": 9,
+        "sells": 8,
+        "buyers": 7,
+        "sellers": 6,
+        "unique_traders": 7
+      },
+      "vol_h24_usd": 68.3742694204
+    },
+    {
+      "pool": "solana_76kxiyTaTnPc6f3XFxyPKvbxRBEAbeT2oUoJFs3y7QHL",
+      "name": "$NEYMODE / SOL",
+      "address": "76kxiyTaTnPc6f3XFxyPKvbxRBEAbeT2oUoJFs3y7QHL",
+      "created_at": "2026-12-07T01:13:30Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1384.6084,
+      "fdv_usd": 1744.470057,
+      "tx_h24": {
+        "buys": 10,
+        "sells": 3,
+        "buyers": 4,
+        "sellers": 3,
+        "unique_traders": 4
+      },
+      "vol_h24_usd": 260.3588150511
+    },
+    {
+      "pool": "solana_JtwcT743Wjo9Ls6GRFkdhuvtx2tjjRkZJbHcer59p8w",
+      "name": "Jesus / SOL",
+      "address": "JtwcT743Wjo9Ls6GRFkdhuvtx2tjjRkZJbHcer59p8w",
+      "created_at": "2026-12-07T01:13:29Z",
+      "dex": "pump-fun",
+      "reserve_usd": 4467.6911,
+      "fdv_usd": 11670.41441,
+      "tx_h24": {
+        "buys": 129,
+        "sells": 87,
+        "buyers": 94,
+        "sellers": 25,
+        "unique_traders": 102
+      },
+      "vol_h24_usd": 4122.511976414
+    },
+    {
+      "pool": "solana_3EgWueakm7JMW62MoEJaZk7EYSYi1QQy6mhgZYDi5KBR",
+      "name": "frosty / SOL",
+      "address": "3EgWueakm7JMW62MoEJaZk7EYSYi1QQy6mhgZYDi5KBR",
+      "created_at": "2026-12-07T01:13:26Z",
+      "dex": "pump-fun",
+      "reserve_usd": 74.4533,
+      "fdv_usd": 191.53446168,
+      "tx_h24": {
+        "buys": 53,
+        "sells": 54,
+        "buyers": 11,
+        "sellers": 7,
+        "unique_traders": 11
+      },
+      "vol_h24_usd": 360.8539949233
+    },
+    {
+      "pool": "solana_7bwyQzNZLGG252dHhrvoC7UqvwD3SsRxiPvGQevEnGRa",
+      "name": "Extrav / SOL",
+      "address": "7bwyQzNZLGG252dHhrvoC7UqvwD3SsRxiPvGQevEnGRa",
+      "created_at": "2026-12-07T01:13:26Z",
+      "dex": "pump-fun",
+      "reserve_usd": 507.4014,
+      "fdv_usd": 1354.2749784,
+      "tx_h24": {
+        "buys": 8,
+        "sells": 6,
+        "buyers": 3,
+        "sellers": 1,
+        "unique_traders": 3
+      },
+      "vol_h24_usd": 44.546265008
+    },
+    {
+      "pool": "solana_DGq2hSEmuzcAwZUAtB2pQGM1UHJgSHEWgQQX3Fcd6MVY",
+      "name": "LILBUBBLE / WBTC",
+      "address": "DGq2hSEmuzcAwZUAtB2pQGM1UHJgSHEWgQQX3Fcd6MVY",
+      "created_at": "2026-12-07T01:13:25Z",
+      "dex": "pump-fun",
+      "reserve_usd": 2119.0988,
+      "fdv_usd": 2672.329614,
+      "tx_h24": {
+        "buys": 7,
+        "sells": 10,
+        "buyers": 7,
+        "sellers": 6,
+        "unique_traders": 7
+      },
+      "vol_h24_usd": 1443.3744493569
+    },
+    {
+      "pool": "solana_AeTQszsj1XRzRF6WR8qQw77KWLNbGhoYrukCh2dknoTS",
+      "name": "kfc / SOL",
+      "address": "AeTQszsj1XRzRF6WR8qQw77KWLNbGhoYrukCh2dknoTS",
+      "created_at": "2026-12-07T01:13:24Z",
+      "dex": "pump-fun",
+      "reserve_usd": 3778.3329,
+      "fdv_usd": 5564.140602,
+      "tx_h24": {
+        "buys": 17,
+        "sells": 13,
+        "buyers": 3,
+        "sellers": 2,
+        "unique_traders": 3
+      },
+      "vol_h24_usd": 68.5248294564
+    },
+    {
+      "pool": "solana_6G1Y5a5gC3YBgfaYQRApjRcSvf7WMMziDvoBCaJanboC",
+      "name": "SCRIBBLE / SOL",
+      "address": "6G1Y5a5gC3YBgfaYQRApjRcSvf7WMMziDvoBCaJanboC",
+      "created_at": "2026-12-07T01:13:24Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1300.1844,
+      "fdv_usd": 1640.5479838774,
+      "tx_h24": {
+        "buys": 0,
+        "sells": 1,
+        "buyers": 0,
+        "sellers": 1,
+        "unique_traders": 1
+      },
+      "vol_h24_usd": 1.577915149e-06
+    },
+    {
+      "pool": "solana_8FMHyQfD7wLsSaCpYLQH1KJNTRUJZDePrEsafQpMg4yb",
+      "name": "STELLAR / SOL",
+      "address": "8FMHyQfD7wLsSaCpYLQH1KJNTRUJZDePrEsafQpMg4yb",
+      "created_at": "2026-12-07T01:13:22Z",
+      "dex": "fluxbeam",
+      "reserve_usd": 78552.9769,
+      "fdv_usd": 82466.3894443223,
+      "tx_h24": {
+        "buys": 4,
+        "sells": 0,
+        "buyers": 4,
+        "sellers": 0,
+        "unique_traders": 4
+      },
+      "vol_h24_usd": 68.3248032358
+    },
+    {
+      "pool": "solana_GH1Jjs4qza9XhSgX3dmJLbEsDpQDryqagiFNv5kf2cLA",
+      "name": "QI / CHINU",
+      "address": "GH1Jjs4qza9XhSgX3dmJLbEsDpQDryqagiFNv5kf2cLA",
+      "created_at": "2026-12-07T01:13:20Z",
+      "dex": "pumpswap",
+      "reserve_usd": 2.845,
+      "fdv_usd": 929526.828467497,
+      "tx_h24": {
+        "buys": 0,
+        "sells": 1,
+        "buyers": 0,
+        "sellers": 1,
+        "unique_traders": 1
+      },
+      "vol_h24_usd": 0.03124399752
+    },
+    {
+      "pool": "solana_3s4EndCnzMzr74TmxZ8o4iMBA4XtEs1Y4AiXMLQtbXeY",
+      "name": "MEDIEVAL / SOL",
+      "address": "3s4EndCnzMzr74TmxZ8o4iMBA4XtEs1Y4AiXMLQtbXeY",
+      "created_at": "2026-12-07T01:13:16Z",
+      "dex": "pump-fun",
+      "reserve_usd": 4.9017,
+      "fdv_usd": 8.425779458,
+      "tx_h24": {
+        "buys": 87,
+        "sells": 77,
+        "buyers": 17,
+        "sellers": 13,
+        "unique_traders": 18
+      },
+      "vol_h24_usd": 217.3890868521
+    },
+    {
+      "pool": "solana_3TMk6TudCekx9E3t4CeiNGSHSC5W7hQsAvyGSbh2VHP2",
+      "name": "ADAM / WBTC",
+      "address": "3TMk6TudCekx9E3t4CeiNGSHSC5W7hQsAvyGSbh2VHP2",
+      "created_at": "2026-12-07T01:12:23Z",
+      "dex": "pump-fun",
+      "reserve_usd": 2271.33007397433,
+      "fdv_usd": 2863.863288,
+      "tx_h24": {
+        "buys": 2,
+        "sells": 1,
+        "buyers": 2,
+        "sellers": 1,
+        "unique_traders": 2
+      },
+      "vol_h24_usd": 413.0161824681
+    },
+    {
+      "pool": "solana_ERuqaWDcbnavQX9dMt6qbEgupwA9r8ugrPvJTQeFHW7B",
+      "name": "$juang / SOL",
+      "address": "ERuqaWDcbnavQX9dMt6qbEgupwA9r8ugrPvJTQeFHW7B",
+      "created_at": "2026-12-07T01:12:17Z",
+      "dex": "pump-fun",
+      "reserve_usd": 363.377097262314,
+      "fdv_usd": 904.848937,
+      "tx_h24": {
+        "buys": 4,
+        "sells": 7,
+        "buyers": 3,
+        "sellers": 2,
+        "unique_traders": 3
+      },
+      "vol_h24_usd": 38.0107785123
+    },
+    {
+      "pool": "solana_EUF3Rv4ozKbGpkv2eTpMfkWyueDw1o25M7rkzqqpUmvd",
+      "name": "LILBUBBLE / WBTC",
+      "address": "EUF3Rv4ozKbGpkv2eTpMfkWyueDw1o25M7rkzqqpUmvd",
+      "created_at": "2026-12-07T01:12:11Z",
+      "dex": "pump-fun",
+      "reserve_usd": 2516.087,
+      "fdv_usd": 3209.446813,
+      "tx_h24": {
+        "buys": 17,
+        "sells": 18,
+        "buyers": 16,
+        "sellers": 14,
+        "unique_traders": 19
+      },
+      "vol_h24_usd": 2592.8879814806
+    },
+    {
+      "pool": "solana_2tVjJTXNCBAtg8SmeKioWyABtumd27S6XcZEeZX6bWY2",
+      "name": "UWN / SOL",
+      "address": "2tVjJTXNCBAtg8SmeKioWyABtumd27S6XcZEeZX6bWY2",
+      "created_at": "2026-12-07T01:12:11Z",
+      "dex": "pump-fun",
+      "reserve_usd": 3932.4413,
+      "fdv_usd": 27661.35826,
+      "tx_h24": {
+        "buys": 159,
+        "sells": 119,
+        "buyers": 7,
+        "sellers": 7,
+        "unique_traders": 8
+      },
+      "vol_h24_usd": 584.722399779
+    },
+    {
+      "pool": "solana_D9RAvsH8akjrUSi2YQvmnHHJr6xUK37nRco9EKetyReC",
+      "name": "QBTC / SOL",
+      "address": "D9RAvsH8akjrUSi2YQvmnHHJr6xUK37nRco9EKetyReC",
+      "created_at": "2026-12-07T01:12:08Z",
+      "dex": "pumpswap",
+      "reserve_usd": 140552.0591,
+      "fdv_usd": 73905.22285,
+      "tx_h24": {
+        "buys": 83,
+        "sells": 29,
+        "buyers": 50,
+        "sellers": 17,
+        "unique_traders": 50
+      },
+      "vol_h24_usd": 27013.3671921808
+    },
+    {
+      "pool": "solana_8fqBRkoyhu6QPPjJcp5A3TRtc9kPyvrJg9pBJVSR5PKT",
+      "name": "$juang / SOL",
+      "address": "8fqBRkoyhu6QPPjJcp5A3TRtc9kPyvrJg9pBJVSR5PKT",
+      "created_at": "2026-12-07T01:12:07Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1194.01031812736,
+      "fdv_usd": 3008.638908,
+      "tx_h24": {
+        "buys": 2,
+        "sells": 3,
+        "buyers": 2,
+        "sellers": 2,
+        "unique_traders": 2
+      },
+      "vol_h24_usd": 37.0305142642
+    },
+    {
+      "pool": "solana_9hBCpFoJVcNGhWGX1ZK1B3NpAPpd3A2b6DZzieLETgKN",
+      "name": "MEDIEVAL / SOL",
+      "address": "9hBCpFoJVcNGhWGX1ZK1B3NpAPpd3A2b6DZzieLETgKN",
+      "created_at": "2026-12-07T01:12:06Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1693.2829,
+      "fdv_usd": 4794.353762,
+      "tx_h24": {
+        "buys": 60,
+        "sells": 54,
+        "buyers": 14,
+        "sellers": 14,
+        "unique_traders": 14
+      },
+      "vol_h24_usd": 876.8336556788
+    },
+    {
+      "pool": "solana_DeLdTEnfT6Kp9KdtM7u1eG3QV53CQtf3RrjqjXP5ZB5z",
+      "name": "BITCOINER / WBTC",
+      "address": "DeLdTEnfT6Kp9KdtM7u1eG3QV53CQtf3RrjqjXP5ZB5z",
+      "created_at": "2026-12-07T01:12:06Z",
+      "dex": "pump-fun",
+      "reserve_usd": 2592.47464024163,
+      "fdv_usd": 3028.422504,
+      "tx_h24": {
+        "buys": 10,
+        "sells": 9,
+        "buyers": 6,
+        "sellers": 6,
+        "unique_traders": 6
+      },
+      "vol_h24_usd": 1979.9345308991
+    },
+    {
+      "pool": "solana_2WvJGjgupsigzdhVymaBM56gK8Zd894H7QeQtbFXVgo4",
+      "name": "Solanian / SOL",
+      "address": "2WvJGjgupsigzdhVymaBM56gK8Zd894H7QeQtbFXVgo4",
+      "created_at": "2026-12-07T01:12:05Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1542.3998,
+      "fdv_usd": 1982.269186,
+      "tx_h24": {
+        "buys": 14,
+        "sells": 15,
+        "buyers": 12,
+        "sellers": 11,
+        "unique_traders": 12
+      },
+      "vol_h24_usd": 2116.9557274899
+    },
+    {
+      "pool": "solana_E5TrjMi55av8pWiCKmEhoEE39sFyyMbXsoPgHkaqQNMa",
+      "name": "Solanian / SOL",
+      "address": "E5TrjMi55av8pWiCKmEhoEE39sFyyMbXsoPgHkaqQNMa",
+      "created_at": "2026-12-07T01:12:03Z",
+      "dex": "pump-fun",
+      "reserve_usd": 2239.9553,
+      "fdv_usd": 3067.028863,
+      "tx_h24": {
+        "buys": 255,
+        "sells": 219,
+        "buyers": 133,
+        "sellers": 121,
+        "unique_traders": 134
+      },
+      "vol_h24_usd": 16760.4370944398
+    },
+    {
+      "pool": "solana_EGYhMhigZveo8YnWBNzpQJnAQ6E5ARwmUrG1ZSkLn8QG",
+      "name": "Soldier / SOL",
+      "address": "EGYhMhigZveo8YnWBNzpQJnAQ6E5ARwmUrG1ZSkLn8QG",
+      "created_at": "2026-12-07T01:11:58Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1461.1017,
+      "fdv_usd": 1845.681292,
+      "tx_h24": {
+        "buys": 42,
+        "sells": 37,
+        "buyers": 34,
+        "sellers": 25,
+        "unique_traders": 34
+      },
+      "vol_h24_usd": 2548.4447837455
+    },
+    {
+      "pool": "solana_8cWQm3wsQYnTh9JWmADGNYdd38qXR51D4J4gHsHAHqQT",
+      "name": "$MFRG / SOL",
+      "address": "8cWQm3wsQYnTh9JWmADGNYdd38qXR51D4J4gHsHAHqQT",
+      "created_at": "2026-12-07T01:11:57Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1153.5939,
+      "fdv_usd": 4603.790318,
+      "tx_h24": {
+        "buys": 9,
+        "sells": 6,
+        "buyers": 3,
+        "sellers": 3,
+        "unique_traders": 3
+      },
+      "vol_h24_usd": 352.9390850773
+    },
+    {
+      "pool": "solana_9ChrPFtDAAYYP9Txhr9onJMf6tTJ6t4ssCMAa2CNgwVn",
+      "name": "COOKED / SOL",
+      "address": "9ChrPFtDAAYYP9Txhr9onJMf6tTJ6t4ssCMAa2CNgwVn",
+      "created_at": "2026-12-07T01:11:54Z",
+      "dex": "pump-fun",
+      "reserve_usd": 3952.0327,
+      "fdv_usd": 10527.479288,
+      "tx_h24": {
+        "buys": 44,
+        "sells": 30,
+        "buyers": 8,
+        "sellers": 7,
+        "unique_traders": 8
+      },
+      "vol_h24_usd": 437.5461369599
+    },
+    {
+      "pool": "solana_Gu94zd9VjaydPqJNkP59w6V6Gdsqv6EWRC2zuBWHj8Us",
+      "name": "ZZZ / SOL",
+      "address": "Gu94zd9VjaydPqJNkP59w6V6Gdsqv6EWRC2zuBWHj8Us",
+      "created_at": "2026-12-07T01:11:53Z",
+      "dex": "pump-fun",
+      "reserve_usd": 103.4118,
+      "fdv_usd": 256.458099,
+      "tx_h24": {
+        "buys": 23,
+        "sells": 33,
+        "buyers": 2,
+        "sellers": 2,
+        "unique_traders": 2
+      },
+      "vol_h24_usd": 32.5647320816
+    },
+    {
+      "pool": "solana_EzAq5JZapJh8FZ5Aumhj8AVWrhtREbRTFfPRAnGKWV9o",
+      "name": "ADAM / SOL",
+      "address": "EzAq5JZapJh8FZ5Aumhj8AVWrhtREbRTFfPRAnGKWV9o",
+      "created_at": "2026-12-07T01:11:51Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1375.11305269208,
+      "fdv_usd": 1734.093028,
+      "tx_h24": {
+        "buys": 47,
+        "sells": 44,
+        "buyers": 43,
+        "sellers": 42,
+        "unique_traders": 43
+      },
+      "vol_h24_usd": 2881.4152152286
+    },
+    {
+      "pool": "solana_3m92EJ65NiZeCQFDXVCf3V8yDppAahEmNY6WAC4J61S6",
+      "name": "Solanian / SOL",
+      "address": "3m92EJ65NiZeCQFDXVCf3V8yDppAahEmNY6WAC4J61S6",
+      "created_at": "2026-12-07T01:11:50Z",
+      "dex": "pump-fun",
+      "reserve_usd": 3386.7071,
+      "fdv_usd": 6131.430111,
+      "tx_h24": {
+        "buys": 42,
+        "sells": 19,
+        "buyers": 41,
+        "sellers": 17,
+        "unique_traders": 41
+      },
+      "vol_h24_usd": 2572.1039442786
+    },
+    {
+      "pool": "solana_Fss9jqutaRZVZpsGMgWshimkJD29ygYz7WLq78c3xHdo",
+      "name": "GTA6 / SOL",
+      "address": "Fss9jqutaRZVZpsGMgWshimkJD29ygYz7WLq78c3xHdo",
+      "created_at": "2026-12-07T01:11:49Z",
+      "dex": "pump-fun",
+      "reserve_usd": 219.1518,
+      "fdv_usd": 548.5686882,
+      "tx_h24": {
+        "buys": 18,
+        "sells": 24,
+        "buyers": 5,
+        "sellers": 4,
+        "unique_traders": 6
+      },
+      "vol_h24_usd": 79.5405235255
+    },
+    {
+      "pool": "solana_2TSkm8PJ5SXJDKuHjur2K2c7Jk4QUNuaYCxYsQtFtabp",
+      "name": "JSV / SOL",
+      "address": "2TSkm8PJ5SXJDKuHjur2K2c7Jk4QUNuaYCxYsQtFtabp",
+      "created_at": "2026-12-07T01:11:48Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1389.5492,
+      "fdv_usd": 1754.058523,
+      "tx_h24": {
+        "buys": 6,
+        "sells": 2,
+        "buyers": 4,
+        "sellers": 2,
+        "unique_traders": 4
+      },
+      "vol_h24_usd": 262.7885977537
+    },
+    {
+      "pool": "solana_AdCjLfYroS7HcPZeGPyNhdM4nfmjpWFDNEuquFsG2h5P",
+      "name": "BITCOINER / SOL",
+      "address": "AdCjLfYroS7HcPZeGPyNhdM4nfmjpWFDNEuquFsG2h5P",
+      "created_at": "2026-12-07T01:11:46Z",
+      "dex": "meteora-dbc",
+      "reserve_usd": 23903.4947,
+      "fdv_usd": 24056.94504,
+      "tx_h24": {
+        "buys": 4,
+        "sells": 0,
+        "buyers": 4,
+        "sellers": 0,
+        "unique_traders": 4
+      },
+      "vol_h24_usd": 885.4329144964
+    },
+    {
+      "pool": "solana_C2hpipXRKgXe3WdEwXayByeChaJeLw8aPuyVUFE73Dmx",
+      "name": "BTC / BITCOINER",
+      "address": "C2hpipXRKgXe3WdEwXayByeChaJeLw8aPuyVUFE73Dmx",
+      "created_at": "2026-12-07T01:11:45Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1430.329,
+      "fdv_usd": 1802.906969,
+      "tx_h24": {
+        "buys": 2,
+        "sells": 3,
+        "buyers": 2,
+        "sellers": 2,
+        "unique_traders": 2
+      },
+      "vol_h24_usd": 338.6023214034
+    },
+    {
+      "pool": "solana_BPfq5L3MrpzR8PuMkUGw1e3fhprkAdSdkYL9uxutq8DD",
+      "name": "SOLAINER / BITCOINER",
+      "address": "BPfq5L3MrpzR8PuMkUGw1e3fhprkAdSdkYL9uxutq8DD",
+      "created_at": "2026-12-07T01:11:22Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1551.9353,
+      "fdv_usd": 1959.781298,
+      "tx_h24": {
+        "buys": 4,
+        "sells": 6,
+        "buyers": 4,
+        "sellers": 4,
+        "unique_traders": 4
+      },
+      "vol_h24_usd": 294.268214264
+    },
+    {
+      "pool": "solana_2eVispufpcUdbNaLDQmDQDvd5EEi5Qbd3m26Rhm5Ds3N",
+      "name": "BTC / SOL",
+      "address": "2eVispufpcUdbNaLDQmDQDvd5EEi5Qbd3m26Rhm5Ds3N",
+      "created_at": "2026-12-07T01:11:21Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1362.8693,
+      "fdv_usd": 1720.46339,
+      "tx_h24": {
+        "buys": 5,
+        "sells": 10,
+        "buyers": 4,
+        "sellers": 4,
+        "unique_traders": 4
+      },
+      "vol_h24_usd": 677.596958736
+    },
+    {
+      "pool": "solana_E9kavXKpzfnJieFpKn5fHAQG3JVNbPKbWcj6fh2QAeJS",
+      "name": "SOLAINER / BITCOINER",
+      "address": "E9kavXKpzfnJieFpKn5fHAQG3JVNbPKbWcj6fh2QAeJS",
+      "created_at": "2026-12-07T01:11:17Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1590.03520310845,
+      "fdv_usd": 2004.835712,
+      "tx_h24": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "unique_traders": 1
+      },
+      "vol_h24_usd": 0.06721592585
+    },
+    {
+      "pool": "solana_8yt9AxxL9ttDVGb7cyESzDDCG2NdSxe6bSsTkz1QgdnV",
+      "name": "Bitcoiner / SOL",
+      "address": "8yt9AxxL9ttDVGb7cyESzDDCG2NdSxe6bSsTkz1QgdnV",
+      "created_at": "2026-12-07T01:11:15Z",
+      "dex": "meteora-damm-v2",
+      "reserve_usd": 32353.7466,
+      "fdv_usd": 17339.8344,
+      "tx_h24": {
+        "buys": 378,
+        "sells": 254,
+        "buyers": 279,
+        "sellers": 145,
+        "unique_traders": 281
+      },
+      "vol_h24_usd": 76467.5552727995
+    },
+    {
+      "pool": "solana_ENDNgZ9a5mCM73KoxtWGovBcDtMHrx89QGJhnLpjuXaN",
+      "name": "Bitty / WBTC",
+      "address": "ENDNgZ9a5mCM73KoxtWGovBcDtMHrx89QGJhnLpjuXaN",
+      "created_at": "2026-12-07T01:11:14Z",
+      "dex": "pump-fun",
+      "reserve_usd": 2150.4199,
+      "fdv_usd": 2690.942053,
+      "tx_h24": {
+        "buys": 23,
+        "sells": 28,
+        "buyers": 21,
+        "sellers": 21,
+        "unique_traders": 21
+      },
+      "vol_h24_usd": 2299.2547628471
+    },
+    {
+      "pool": "solana_CgkNK4MZi4JpkdtgdjZCVJ9Ts1xJkgUbeK2m5irMHbtv",
+      "name": "dogbaton / SOL",
+      "address": "CgkNK4MZi4JpkdtgdjZCVJ9Ts1xJkgUbeK2m5irMHbtv",
+      "created_at": "2026-12-07T01:11:14Z",
+      "dex": "pump-fun",
+      "reserve_usd": 45.5794,
+      "fdv_usd": 135.5463578,
+      "tx_h24": {
+        "buys": 81,
+        "sells": 75,
+        "buyers": 10,
+        "sellers": 10,
+        "unique_traders": 11
+      },
+      "vol_h24_usd": 485.6186948263
+    },
+    {
+      "pool": "solana_8TTtF5PRbKpVcvrzi26jEpvMGGtfSh7aRu4YBP8mN1pn",
+      "name": "COD / SOL",
+      "address": "8TTtF5PRbKpVcvrzi26jEpvMGGtfSh7aRu4YBP8mN1pn",
+      "created_at": "2026-12-07T01:11:13Z",
+      "dex": "pump-fun",
+      "reserve_usd": 21.8915,
+      "fdv_usd": 55.85901108,
+      "tx_h24": {
+        "buys": 69,
+        "sells": 68,
+        "buyers": 6,
+        "sellers": 6,
+        "unique_traders": 7
+      },
+      "vol_h24_usd": 285.2874196156
+    },
+    {
+      "pool": "solana_GVxGTnS3AdVthaXq644QHRQzqTyHVVFP3ESxnW6Q3GX3",
+      "name": "SOLAINER / SOL",
+      "address": "GVxGTnS3AdVthaXq644QHRQzqTyHVVFP3ESxnW6Q3GX3",
+      "created_at": "2026-12-07T01:11:10Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1391.3471,
+      "fdv_usd": 1724.558716,
+      "tx_h24": {
+        "buys": 7,
+        "sells": 8,
+        "buyers": 6,
+        "sellers": 6,
+        "unique_traders": 6
+      },
+      "vol_h24_usd": 735.0612277153
+    },
+    {
+      "pool": "solana_6qGpGNSiRLnqvoL3rtdzc8SPA9vWw8JfUZDcpm6vLRoR",
+      "name": "Solanian / SOL",
+      "address": "6qGpGNSiRLnqvoL3rtdzc8SPA9vWw8JfUZDcpm6vLRoR",
+      "created_at": "2026-12-07T01:11:09Z",
+      "dex": "pump-fun",
+      "reserve_usd": 3587.3362,
+      "fdv_usd": 7519.960982,
+      "tx_h24": {
+        "buys": 311,
+        "sells": 171,
+        "buyers": 148,
+        "sellers": 98,
+        "unique_traders": 148
+      },
+      "vol_h24_usd": 14149.8321929692
+    },
+    {
+      "pool": "solana_24gEHMrFjg9u1aYDtiKYiyWKy53ZjUTjJef9GNaKrNrg",
+      "name": "Jesus / SOL",
+      "address": "24gEHMrFjg9u1aYDtiKYiyWKy53ZjUTjJef9GNaKrNrg",
+      "created_at": "2026-12-07T01:11:08Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1351.8275,
+      "fdv_usd": 1700.647638,
+      "tx_h24": {
+        "buys": 39,
+        "sells": 38,
+        "buyers": 28,
+        "sellers": 35,
+        "unique_traders": 36
+      },
+      "vol_h24_usd": 2739.2271282059
+    },
+    {
+      "pool": "solana_F4g66ntKz98Dtf3eA2J9i4tkzUChXDqC8SKQbXk6h5Qp",
+      "name": "NVIDIA / SOL",
+      "address": "F4g66ntKz98Dtf3eA2J9i4tkzUChXDqC8SKQbXk6h5Qp",
+      "created_at": "2026-12-07T01:11:08Z",
+      "dex": "meteora-damm-v2",
+      "reserve_usd": 1277.3992,
+      "fdv_usd": 4.094317578,
+      "tx_h24": {
+        "buys": 57,
+        "sells": 56,
+        "buyers": 55,
+        "sellers": 47,
+        "unique_traders": 68
+      },
+      "vol_h24_usd": 816.0324681626
+    },
+    {
+      "pool": "solana_6wyb3gjWaQqsNWPBkHvYhXXff4TABW7ycMcA1u1sJKX9",
+      "name": "BLACC / SOL",
+      "address": "6wyb3gjWaQqsNWPBkHvYhXXff4TABW7ycMcA1u1sJKX9",
+      "created_at": "2026-12-07T01:11:07Z",
+      "dex": "pump-fun",
+      "reserve_usd": 34.3157,
+      "fdv_usd": 89.79841,
+      "tx_h24": {
+        "buys": 68,
+        "sells": 70,
+        "buyers": 13,
+        "sellers": 13,
+        "unique_traders": 14
+      },
+      "vol_h24_usd": 193.6051509655
+    },
+    {
+      "pool": "solana_gbWwpAu6mvipaWiyF6yQFnH8GPXwGXgdp4tzVN7rtKv",
+      "name": "cutie / SOL",
+      "address": "gbWwpAu6mvipaWiyF6yQFnH8GPXwGXgdp4tzVN7rtKv",
+      "created_at": "2026-12-07T01:11:06Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1382.1467,
+      "fdv_usd": 1742.122084,
+      "tx_h24": {
+        "buys": 5,
+        "sells": 1,
+        "buyers": 5,
+        "sellers": 1,
+        "unique_traders": 5
+      },
+      "vol_h24_usd": 25.36140025
+    },
+    {
+      "pool": "solana_vEQrEehv3DyKXb58j5Gqp9b5YuWczvvhyartWyP2VpQ",
+      "name": "SOLAINER / BITCOINER",
+      "address": "vEQrEehv3DyKXb58j5Gqp9b5YuWczvvhyartWyP2VpQ",
+      "created_at": "2026-12-07T01:11:03Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1692.13076762499,
+      "fdv_usd": 2133.565943,
+      "tx_h24": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "unique_traders": 1
+      },
+      "vol_h24_usd": 0.05932476307
+    },
+    {
+      "pool": "solana_9RShX2kSqHXw5vC8zbc2T1Rcc5QkgtWd2ZYe6MRLPHss",
+      "name": "Solanian / SOL",
+      "address": "9RShX2kSqHXw5vC8zbc2T1Rcc5QkgtWd2ZYe6MRLPHss",
+      "created_at": "2026-12-07T01:11:02Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1965.392,
+      "fdv_usd": 2637.431543,
+      "tx_h24": {
+        "buys": 254,
+        "sells": 159,
+        "buyers": 127,
+        "sellers": 108,
+        "unique_traders": 127
+      },
+      "vol_h24_usd": 12083.8099459455
+    },
+    {
+      "pool": "solana_AY8UjAFYitXBT7GecW11Xg4yvp5MyCUM7Vq1oDnrnvYs",
+      "name": "BITCOINER / SOL",
+      "address": "AY8UjAFYitXBT7GecW11Xg4yvp5MyCUM7Vq1oDnrnvYs",
+      "created_at": "2026-12-07T01:11:01Z",
+      "dex": "meteora-dlmm-pro",
+      "reserve_usd": 191.7515,
+      "fdv_usd": 414441.855919002,
+      "tx_h24": {
+        "buys": 112,
+        "sells": 137,
+        "buyers": 49,
+        "sellers": 44,
+        "unique_traders": 72
+      },
+      "vol_h24_usd": 839.6750506945
+    },
+    {
+      "pool": "solana_E3ts6pFuVvy7nHVSERjYrXke2MzaLR3SnwT6qHL293ce",
+      "name": "$juang / SOL",
+      "address": "E3ts6pFuVvy7nHVSERjYrXke2MzaLR3SnwT6qHL293ce",
+      "created_at": "2026-12-07T01:11:00Z",
+      "dex": "pump-fun",
+      "reserve_usd": 987.875130525447,
+      "fdv_usd": 2490.897442,
+      "tx_h24": {
+        "buys": 6,
+        "sells": 9,
+        "buyers": 6,
+        "sellers": 6,
+        "unique_traders": 6
+      },
+      "vol_h24_usd": 45.6344374786
+    },
+    {
+      "pool": "solana_EoBSmcT7kmYVbNamq8Svd4tLvvo5jKB1M4wiGADcTi8E",
+      "name": "ImFake / SOL",
+      "address": "EoBSmcT7kmYVbNamq8Svd4tLvvo5jKB1M4wiGADcTi8E",
+      "created_at": "2026-12-07T01:10:58Z",
+      "dex": "pump-fun",
+      "reserve_usd": 3920.3434,
+      "fdv_usd": 8338.53097,
+      "tx_h24": {
+        "buys": 7,
+        "sells": 2,
+        "buyers": 3,
+        "sellers": 2,
+        "unique_traders": 3
+      },
+      "vol_h24_usd": 2345.3544928388
+    },
+    {
+      "pool": "solana_3ZbEA26fSdxtgfTYrNfvYc3ZnMgjXr9K6mCSKEJ49HyA",
+      "name": "BITCOINER / SOL",
+      "address": "3ZbEA26fSdxtgfTYrNfvYc3ZnMgjXr9K6mCSKEJ49HyA",
+      "created_at": "2026-12-07T01:10:58Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1567.8325328353,
+      "fdv_usd": 1976.840919,
+      "tx_h24": {
+        "buys": 1,
+        "sells": 1,
+        "buyers": 1,
+        "sellers": 1,
+        "unique_traders": 1
+      },
+      "vol_h24_usd": 606.0393602503
+    },
+    {
+      "pool": "solana_DADfPTwmFkoFN6azZv79ptymHjG5fFJ7hP1yHzb2dSkD",
+      "name": "PUMP / PUMP",
+      "address": "DADfPTwmFkoFN6azZv79ptymHjG5fFJ7hP1yHzb2dSkD",
+      "created_at": "2026-12-07T01:10:56Z",
+      "dex": "pump-fun",
+      "reserve_usd": 2180.9843,
+      "fdv_usd": 2748.710791,
+      "tx_h24": {
+        "buys": 5,
+        "sells": 3,
+        "buyers": 3,
+        "sellers": 3,
+        "unique_traders": 3
+      },
+      "vol_h24_usd": 169.2386426199
+    },
+    {
+      "pool": "solana_8sgfkhxDUb7DXJDaBQn667AYe4RYSex4vYPmP4RjQq8K",
+      "name": "kittylick / SOL",
+      "address": "8sgfkhxDUb7DXJDaBQn667AYe4RYSex4vYPmP4RjQq8K",
+      "created_at": "2026-12-07T01:10:55Z",
+      "dex": "pump-fun",
+      "reserve_usd": 493.4354,
+      "fdv_usd": 1290.2321898,
+      "tx_h24": {
+        "buys": 20,
+        "sells": 20,
+        "buyers": 4,
+        "sellers": 4,
+        "unique_traders": 4
+      },
+      "vol_h24_usd": 127.2142411129
+    },
+    {
+      "pool": "solana_8Mu4jhgH7iMbz6xNquEGTRg2F9ecS9bAA4K8zReCTxzt",
+      "name": "SOLAINER / SOL",
+      "address": "8Mu4jhgH7iMbz6xNquEGTRg2F9ecS9bAA4K8zReCTxzt",
+      "created_at": "2026-12-07T01:10:55Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1401.6052,
+      "fdv_usd": 1825.564145,
+      "tx_h24": {
+        "buys": 6,
+        "sells": 9,
+        "buyers": 6,
+        "sellers": 5,
+        "unique_traders": 6
+      },
+      "vol_h24_usd": 1252.9520939079
+    },
+    {
+      "pool": "solana_8NKZ12NAyDmT6w9Lt9Ca4UxhAYozR4fpRd9Bq8CUoTgK",
+      "name": "SOLAINER / WBTC",
+      "address": "8NKZ12NAyDmT6w9Lt9Ca4UxhAYozR4fpRd9Bq8CUoTgK",
+      "created_at": "2026-12-07T01:10:54Z",
+      "dex": "pump-fun",
+      "reserve_usd": 2129.33533534441,
+      "fdv_usd": 2684.821723,
+      "tx_h24": {
+        "buys": 7,
+        "sells": 6,
+        "buyers": 5,
+        "sellers": 6,
+        "unique_traders": 6
+      },
+      "vol_h24_usd": 1229.561806425
+    },
+    {
+      "pool": "solana_GmHS6GEFbjpNxJr7Brbk18Zd6Lc9DUiYZr5bguRqRYYZ",
+      "name": "VICE / SOL",
+      "address": "GmHS6GEFbjpNxJr7Brbk18Zd6Lc9DUiYZr5bguRqRYYZ",
+      "created_at": "2026-12-07T01:10:46Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1581.9352,
+      "fdv_usd": 2027.997203,
+      "tx_h24": {
+        "buys": 4,
+        "sells": 0,
+        "buyers": 3,
+        "sellers": 0,
+        "unique_traders": 3
+      },
+      "vol_h24_usd": 172.9550101847
+    },
+    {
+      "pool": "solana_9RHBrzzpeosP4kggKiaNCnbbPr5vwoKmEuoydDhbhdS6",
+      "name": "BTCAZTION / BITCOINER",
+      "address": "9RHBrzzpeosP4kggKiaNCnbbPr5vwoKmEuoydDhbhdS6",
+      "created_at": "2026-12-07T01:10:46Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1662.39605276302,
+      "fdv_usd": 2096.072613,
+      "tx_h24": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "unique_traders": 1
+      },
+      "vol_h24_usd": 0.05820275625
+    },
+    {
+      "pool": "solana_5oYaKhXNqqe2d6K58JHzx3h9DkXtGxbLpVN9PRRppaYU",
+      "name": "COOKED / SOL",
+      "address": "5oYaKhXNqqe2d6K58JHzx3h9DkXtGxbLpVN9PRRppaYU",
+      "created_at": "2026-12-07T01:10:45Z",
+      "dex": "pump-fun",
+      "reserve_usd": 72.5631,
+      "fdv_usd": 113.7136556,
+      "tx_h24": {
+        "buys": 32,
+        "sells": 42,
+        "buyers": 8,
+        "sellers": 8,
+        "unique_traders": 8
+      },
+      "vol_h24_usd": 509.4408808537
+    },
+    {
+      "pool": "solana_CTeWX1zvigz72n8veY95rFbXdNY3w7qHy8jFvesKuLDM",
+      "name": "BITCOINER / SOL",
+      "address": "CTeWX1zvigz72n8veY95rFbXdNY3w7qHy8jFvesKuLDM",
+      "created_at": "2026-12-07T01:10:42Z",
+      "dex": "meteora-damm-v2",
+      "reserve_usd": 9.0547,
+      "fdv_usd": 542655.466857416,
+      "tx_h24": {
+        "buys": 1,
+        "sells": 1,
+        "buyers": 1,
+        "sellers": 1,
+        "unique_traders": 1
+      },
+      "vol_h24_usd": 0.02343718331
+    },
+    {
+      "pool": "solana_HydpdTKXhW6Ek1BCRHzoy34shYyc6MMUoM5Bk2QVZuTe",
+      "name": "OFFICIAL / SOL",
+      "address": "HydpdTKXhW6Ek1BCRHzoy34shYyc6MMUoM5Bk2QVZuTe",
+      "created_at": "2026-12-07T01:10:40Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1569.1707,
+      "fdv_usd": 1966.594159,
+      "tx_h24": {
+        "buys": 13,
+        "sells": 20,
+        "buyers": 13,
+        "sellers": 11,
+        "unique_traders": 13
+      },
+      "vol_h24_usd": 981.5017780383
+    },
+    {
+      "pool": "solana_8L3LE3pqTDQoX3KVZc6qJ5NtDAQZus8wbJsDiBZS6umi",
+      "name": "kittylick / SOL",
+      "address": "8L3LE3pqTDQoX3KVZc6qJ5NtDAQZus8wbJsDiBZS6umi",
+      "created_at": "2026-12-07T01:10:40Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1718.4826,
+      "fdv_usd": 4278.36203,
+      "tx_h24": {
+        "buys": 11,
+        "sells": 8,
+        "buyers": 4,
+        "sellers": 4,
+        "unique_traders": 4
+      },
+      "vol_h24_usd": 950.8656146154
+    },
+    {
+      "pool": "solana_9Tpefi72fYueJfZYPUSSSqehGh3ogZN1PFzeC2UiyCAK",
+      "name": "BLACC / SOL",
+      "address": "9Tpefi72fYueJfZYPUSSSqehGh3ogZN1PFzeC2UiyCAK",
+      "created_at": "2026-12-07T01:10:39Z",
+      "dex": "pump-fun",
+      "reserve_usd": 2007.95020171174,
+      "fdv_usd": 5104.840972,
+      "tx_h24": {
+        "buys": 8,
+        "sells": 4,
+        "buyers": 2,
+        "sellers": 2,
+        "unique_traders": 2
+      },
+      "vol_h24_usd": 64.4623089866
+    },
+    {
+      "pool": "solana_5i6Q5dwWW4wAPbg87ekLTAZpKVXLr8nhMd2hRhgRVejV",
+      "name": "$AICRASH / SOL",
+      "address": "5i6Q5dwWW4wAPbg87ekLTAZpKVXLr8nhMd2hRhgRVejV",
+      "created_at": "2026-12-07T01:10:33Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1352.2452,
+      "fdv_usd": 1703.731309,
+      "tx_h24": {
+        "buys": 4,
+        "sells": 1,
+        "buyers": 4,
+        "sellers": 1,
+        "unique_traders": 4
+      },
+      "vol_h24_usd": 5.9102239934
+    },
+    {
+      "pool": "solana_Gq78WH3jqFVZFEZGZvY8vi5dfodRKbpsviGcvBa9xPv8",
+      "name": "RUFEN / SOL",
+      "address": "Gq78WH3jqFVZFEZGZvY8vi5dfodRKbpsviGcvBa9xPv8",
+      "created_at": "2026-12-07T01:10:30Z",
+      "dex": "pump-fun",
+      "reserve_usd": 524.4342,
+      "fdv_usd": 1318.1367484,
+      "tx_h24": {
+        "buys": 15,
+        "sells": 20,
+        "buyers": 5,
+        "sellers": 5,
+        "unique_traders": 5
+      },
+      "vol_h24_usd": 20.8615636316
+    },
+    {
+      "pool": "solana_9LFVfqwhgbJEdi6C2f8uHydT8jnbSVL6BV2oq1rtKrGj",
+      "name": "NYE / SOL",
+      "address": "9LFVfqwhgbJEdi6C2f8uHydT8jnbSVL6BV2oq1rtKrGj",
+      "created_at": "2026-12-07T01:10:29Z",
+      "dex": "pump-fun",
+      "reserve_usd": 258.2458,
+      "fdv_usd": 352.7631346,
+      "tx_h24": {
+        "buys": 30,
+        "sells": 36,
+        "buyers": 11,
+        "sellers": 11,
+        "unique_traders": 11
+      },
+      "vol_h24_usd": 532.8975873122
+    },
+    {
+      "pool": "solana_8h6jwRJVZPs3aTeUywbKJ31DfuXDVPfn4HApPUTBre5o",
+      "name": "NIMBLE / SOL",
+      "address": "8h6jwRJVZPs3aTeUywbKJ31DfuXDVPfn4HApPUTBre5o",
+      "created_at": "2026-12-07T01:10:29Z",
+      "dex": "pump-fun",
+      "reserve_usd": 474.0544,
+      "fdv_usd": 1169.8436918,
+      "tx_h24": {
+        "buys": 32,
+        "sells": 31,
+        "buyers": 10,
+        "sellers": 10,
+        "unique_traders": 10
+      },
+      "vol_h24_usd": 1017.1314774437
+    },
+    {
+      "pool": "solana_F8PFNHexvX8iRHSqR4ESEMJmKWS8WsMvTnJpL2NtfTQN",
+      "name": "SWESAD / SOL",
+      "address": "F8PFNHexvX8iRHSqR4ESEMJmKWS8WsMvTnJpL2NtfTQN",
+      "created_at": "2026-12-07T01:10:28Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1363.1132,
+      "fdv_usd": 3223.437208,
+      "tx_h24": {
+        "buys": 4,
+        "sells": 5,
+        "buyers": 4,
+        "sellers": 4,
+        "unique_traders": 4
+      },
+      "vol_h24_usd": 352.8731220978
+    },
+    {
+      "pool": "solana_BgrrSwF8wXGdFnDMAiTtbu1ddCbQm1959PUsYzqZyLWL",
+      "name": "ROBIN / SOL",
+      "address": "BgrrSwF8wXGdFnDMAiTtbu1ddCbQm1959PUsYzqZyLWL",
+      "created_at": "2026-12-07T01:10:28Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1538.36415,
+      "fdv_usd": 3900.739458,
+      "tx_h24": {
+        "buys": 3,
+        "sells": 1,
+        "buyers": 3,
+        "sellers": 1,
+        "unique_traders": 3
+      },
+      "vol_h24_usd": 176.6740651904
+    },
+    {
+      "pool": "solana_FBijakQJ5hxXs2Zvpdiqt1rZnno49Kjk6181JWx8T55s",
+      "name": "BITCOINER / SOL",
+      "address": "FBijakQJ5hxXs2Zvpdiqt1rZnno49Kjk6181JWx8T55s",
+      "created_at": "2026-12-07T01:10:28Z",
+      "dex": "pumpswap",
+      "reserve_usd": 0.0061,
+      "fdv_usd": 1004.836078,
+      "tx_h24": {
+        "buys": 623,
+        "sells": 295,
+        "buyers": 326,
+        "sellers": 93,
+        "unique_traders": 335
+      },
+      "vol_h24_usd": 51139.1111356309
+    },
+    {
+      "pool": "solana_4uD9uoz7yiCudaQRn3ZTnYKuQnFqArL6NG3ZwaQ6okMC",
+      "name": "kittylick / SOL",
+      "address": "4uD9uoz7yiCudaQRn3ZTnYKuQnFqArL6NG3ZwaQ6okMC",
+      "created_at": "2026-12-07T01:10:27Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1884.7466,
+      "fdv_usd": 4796.108382,
+      "tx_h24": {
+        "buys": 9,
+        "sells": 5,
+        "buyers": 3,
+        "sellers": 3,
+        "unique_traders": 3
+      },
+      "vol_h24_usd": 74.6354214114
+    },
+    {
+      "pool": "solana_CPw8af1zNodF8pRUVYjsQxDJjfEFdBexQqYJfUXq94TA",
+      "name": "BIRC / SOL",
+      "address": "CPw8af1zNodF8pRUVYjsQxDJjfEFdBexQqYJfUXq94TA",
+      "created_at": "2026-12-07T01:10:27Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1953.0761,
+      "fdv_usd": 5034.539242,
+      "tx_h24": {
+        "buys": 3,
+        "sells": 1,
+        "buyers": 2,
+        "sellers": 1,
+        "unique_traders": 2
+      },
+      "vol_h24_usd": 245.9945854604
+    },
+    {
+      "pool": "solana_99TymrDC9a5XbeTacuFm1qmcugjPPhmT4uEiqN6XEtm5",
+      "name": "SOLAINER / SOL",
+      "address": "99TymrDC9a5XbeTacuFm1qmcugjPPhmT4uEiqN6XEtm5",
+      "created_at": "2026-12-07T01:10:26Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1813.4744,
+      "fdv_usd": 2359.498565,
+      "tx_h24": {
+        "buys": 72,
+        "sells": 83,
+        "buyers": 51,
+        "sellers": 48,
+        "unique_traders": 51
+      },
+      "vol_h24_usd": 5097.1058088669
+    },
+    {
+      "pool": "solana_FsuTD5Wwhch3ge6nEBs49kkBHVSyo9WZMa2Kzt7N9EHk",
+      "name": "FROSTY / SOL",
+      "address": "FsuTD5Wwhch3ge6nEBs49kkBHVSyo9WZMa2Kzt7N9EHk",
+      "created_at": "2026-12-07T01:10:26Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1236.71496953622,
+      "fdv_usd": 3401.1612,
+      "tx_h24": {
+        "buys": 4,
+        "sells": 5,
+        "buyers": 4,
+        "sellers": 4,
+        "unique_traders": 4
+      },
+      "vol_h24_usd": 371.6952608868
+    },
+    {
+      "pool": "solana_13Qx3Q6vTejfiXAge8TNYkZecp4u6rDkxicHk8h87Cv8",
+      "name": "SG / SOL",
+      "address": "13Qx3Q6vTejfiXAge8TNYkZecp4u6rDkxicHk8h87Cv8",
+      "created_at": "2026-12-07T01:10:26Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1569.97271,
+      "fdv_usd": 3648.89417,
+      "tx_h24": {
+        "buys": 4,
+        "sells": 3,
+        "buyers": 4,
+        "sellers": 3,
+        "unique_traders": 4
+      },
+      "vol_h24_usd": 302.0778625528
+    },
+    {
+      "pool": "solana_62miq8emD7fPF1BgyV8osao12v88StUHaERPGTvjkGTd",
+      "name": "NB / SOL",
+      "address": "62miq8emD7fPF1BgyV8osao12v88StUHaERPGTvjkGTd",
+      "created_at": "2026-12-07T01:10:25Z",
+      "dex": "pump-fun",
+      "reserve_usd": 2585.7637,
+      "fdv_usd": 6889.85716,
+      "tx_h24": {
+        "buys": 13,
+        "sells": 8,
+        "buyers": 5,
+        "sellers": 5,
+        "unique_traders": 5
+      },
+      "vol_h24_usd": 948.3509883455
+    },
+    {
+      "pool": "solana_33XnMtrr1i88kEoCYhZGRme93DarvvqgJkFWpPu8UEii",
+      "name": "FANT / SOL",
+      "address": "33XnMtrr1i88kEoCYhZGRme93DarvvqgJkFWpPu8UEii",
+      "created_at": "2026-12-07T01:10:24Z",
+      "dex": "pump-fun",
+      "reserve_usd": 6330.9371,
+      "fdv_usd": 17753.29093,
+      "tx_h24": {
+        "buys": 27,
+        "sells": 14,
+        "buyers": 5,
+        "sellers": 5,
+        "unique_traders": 5
+      },
+      "vol_h24_usd": 1147.8188152219
+    },
+    {
+      "pool": "solana_72xb8TeYUJTvvsoBDFR17L7HLp8byhNFFEguQC5dquTg",
+      "name": "$PAWS / SOL",
+      "address": "72xb8TeYUJTvvsoBDFR17L7HLp8byhNFFEguQC5dquTg",
+      "created_at": "2026-12-07T01:10:24Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1348.80038172068,
+      "fdv_usd": 1700.668745,
+      "tx_h24": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "unique_traders": 1
+      },
+      "vol_h24_usd": 5.8668992101
+    },
+    {
+      "pool": "solana_DqYFfvm11dqQgk5yfMUvFUvECSyGmRqhyEdvC71y2GGT",
+      "name": "OR / SOL",
+      "address": "DqYFfvm11dqQgk5yfMUvFUvECSyGmRqhyEdvC71y2GGT",
+      "created_at": "2026-12-07T01:10:23Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1225.3761,
+      "fdv_usd": 3082.629316,
+      "tx_h24": {
+        "buys": 2,
+        "sells": 3,
+        "buyers": 2,
+        "sellers": 2,
+        "unique_traders": 2
+      },
+      "vol_h24_usd": 227.4200597842
+    },
+    {
+      "pool": "solana_CHHVTXLw7zsSr6xyzT2fk15qnUC4rvzBE9aqod5Xp8f7",
+      "name": "MOLE / SOL",
+      "address": "CHHVTXLw7zsSr6xyzT2fk15qnUC4rvzBE9aqod5Xp8f7",
+      "created_at": "2026-12-07T01:10:23Z",
+      "dex": "pump-fun",
+      "reserve_usd": 584.9682,
+      "fdv_usd": 1465.5500304,
+      "tx_h24": {
+        "buys": 4,
+        "sells": 5,
+        "buyers": 4,
+        "sellers": 4,
+        "unique_traders": 4
+      },
+      "vol_h24_usd": 314.0944334117
+    },
+    {
+      "pool": "solana_FH6SaoPWxyJef9de6bKofwiURP8aR3e7eSxM3kDCQp6q",
+      "name": "FERR / SOL",
+      "address": "FH6SaoPWxyJef9de6bKofwiURP8aR3e7eSxM3kDCQp6q",
+      "created_at": "2026-12-07T01:10:22Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1440.8886,
+      "fdv_usd": 3407.314302,
+      "tx_h24": {
+        "buys": 4,
+        "sells": 5,
+        "buyers": 4,
+        "sellers": 4,
+        "unique_traders": 4
+      },
+      "vol_h24_usd": 344.0494128261
+    },
+    {
+      "pool": "solana_3VLnkn3TJ111QTKudyuLr9tRxtZtpQwaC6E3uKv19D9z",
+      "name": "AWJC / SOL",
+      "address": "3VLnkn3TJ111QTKudyuLr9tRxtZtpQwaC6E3uKv19D9z",
+      "created_at": "2026-12-07T01:10:22Z",
+      "dex": "pump-fun",
+      "reserve_usd": 242.0218,
+      "fdv_usd": 398.3875008,
+      "tx_h24": {
+        "buys": 12,
+        "sells": 16,
+        "buyers": 5,
+        "sellers": 5,
+        "unique_traders": 5
+      },
+      "vol_h24_usd": 389.8500838698
+    },
+    {
+      "pool": "solana_HjGxRByzpmTHBi49XR3tM7NZrvm1537vToFvaH572eqN",
+      "name": "ISLAND / SOL",
+      "address": "HjGxRByzpmTHBi49XR3tM7NZrvm1537vToFvaH572eqN",
+      "created_at": "2026-12-07T01:10:22Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1588.9607,
+      "fdv_usd": 3614.025854,
+      "tx_h24": {
+        "buys": 4,
+        "sells": 4,
+        "buyers": 4,
+        "sellers": 4,
+        "unique_traders": 4
+      },
+      "vol_h24_usd": 343.2377258024
+    },
+    {
+      "pool": "solana_Et4MBxmfyVunMeSTtxwwhzE1i8xoa4qthHxhYXUsDNrg",
+      "name": "KQXBK / SOL",
+      "address": "Et4MBxmfyVunMeSTtxwwhzE1i8xoa4qthHxhYXUsDNrg",
+      "created_at": "2026-12-07T01:10:22Z",
+      "dex": "pump-fun",
+      "reserve_usd": 6074.5882,
+      "fdv_usd": 17364.767378,
+      "tx_h24": {
+        "buys": 20,
+        "sells": 10,
+        "buyers": 6,
+        "sellers": 6,
+        "unique_traders": 6
+      },
+      "vol_h24_usd": 1063.4837381684
+    },
+    {
+      "pool": "solana_81HmbT6LTmHjPex8hMkoeT681sA3VWTm3USC2MEJn5Bm",
+      "name": "TNKKT / SOL",
+      "address": "81HmbT6LTmHjPex8hMkoeT681sA3VWTm3USC2MEJn5Bm",
+      "created_at": "2026-12-07T01:10:21Z",
+      "dex": "pump-fun",
+      "reserve_usd": 5249.1628,
+      "fdv_usd": 14578.362198,
+      "tx_h24": {
+        "buys": 16,
+        "sells": 9,
+        "buyers": 6,
+        "sellers": 6,
+        "unique_traders": 6
+      },
+      "vol_h24_usd": 848.2828693315
+    },
+    {
+      "pool": "solana_2bkSirH1jds2wMprP3E2vPmP5TtTTjam4CV6Yf4HhfkF",
+      "name": "BRIC / SOL",
+      "address": "2bkSirH1jds2wMprP3E2vPmP5TtTTjam4CV6Yf4HhfkF",
+      "created_at": "2026-12-07T01:10:21Z",
+      "dex": "pump-fun",
+      "reserve_usd": 951.0339,
+      "fdv_usd": 2349.765442,
+      "tx_h24": {
+        "buys": 2,
+        "sells": 3,
+        "buyers": 2,
+        "sellers": 2,
+        "unique_traders": 2
+      },
+      "vol_h24_usd": 177.9202319497
+    },
+    {
+      "pool": "solana_GN18ymqojGh9qXC2vvVMx942xNWntEFpngQgofu1kztu",
+      "name": "TIGER / SOL",
+      "address": "GN18ymqojGh9qXC2vvVMx942xNWntEFpngQgofu1kztu",
+      "created_at": "2026-12-07T01:10:20Z",
+      "dex": "pump-fun",
+      "reserve_usd": 215.639,
+      "fdv_usd": 437.1301306,
+      "tx_h24": {
+        "buys": 14,
+        "sells": 18,
+        "buyers": 9,
+        "sellers": 9,
+        "unique_traders": 9
+      },
+      "vol_h24_usd": 483.7237067499
+    },
+    {
+      "pool": "solana_7xPAjM2fBvwbme9U1XrtzEuwVWMAodFQjT267DXBgHmJ",
+      "name": "$MFRG / SOL",
+      "address": "7xPAjM2fBvwbme9U1XrtzEuwVWMAodFQjT267DXBgHmJ",
+      "created_at": "2026-12-07T01:10:18Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1149.0129,
+      "fdv_usd": 3593.685316,
+      "tx_h24": {
+        "buys": 7,
+        "sells": 5,
+        "buyers": 2,
+        "sellers": 2,
+        "unique_traders": 2
+      },
+      "vol_h24_usd": 402.6437096737
+    },
+    {
+      "pool": "solana_3GmdPMoiiWjat5gUk2vsAjy7xHCUZomo6UyoyYx7wQ3Z",
+      "name": "HONK / SOL",
+      "address": "3GmdPMoiiWjat5gUk2vsAjy7xHCUZomo6UyoyYx7wQ3Z",
+      "created_at": "2026-12-07T01:10:17Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1432.5545,
+      "fdv_usd": 1711.261126,
+      "tx_h24": {
+        "buys": 20,
+        "sells": 11,
+        "buyers": 11,
+        "sellers": 10,
+        "unique_traders": 11
+      },
+      "vol_h24_usd": 1229.2422312938
+    },
+    {
+      "pool": "solana_BkxXPWTX94vzxnkjqu31CC1BgUZx8DkrT7c7HCpBYpZb",
+      "name": "LAURA / SOL",
+      "address": "BkxXPWTX94vzxnkjqu31CC1BgUZx8DkrT7c7HCpBYpZb",
+      "created_at": "2026-12-07T01:10:15Z",
+      "dex": "meteora-dbc",
+      "reserve_usd": 0.0,
+      "fdv_usd": 24110.53764,
+      "tx_h24": {
+        "buys": 54,
+        "sells": 71,
+        "buyers": 49,
+        "sellers": 67,
+        "unique_traders": 106
+      },
+      "vol_h24_usd": 1393.624251691
+    },
+    {
+      "pool": "solana_BNsyoQXDMzZSmz6Y9y6FhibKirHn6nwyNup3tzJv3Ws8",
+      "name": "BUSD / USDC",
+      "address": "BNsyoQXDMzZSmz6Y9y6FhibKirHn6nwyNup3tzJv3Ws8",
+      "created_at": "2026-12-07T01:10:14Z",
+      "dex": "pump-fun",
+      "reserve_usd": 843.0123,
+      "fdv_usd": 1062.517564,
+      "tx_h24": {
+        "buys": 2,
+        "sells": 2,
+        "buyers": 2,
+        "sellers": 2,
+        "unique_traders": 2
+      },
+      "vol_h24_usd": 97.0947091699
+    },
+    {
+      "pool": "solana_EynsVkqcywktUSa3ZBgWJkkY2W9KoENKL1vRVp7zw1er",
+      "name": "BTCERS / SOL",
+      "address": "EynsVkqcywktUSa3ZBgWJkkY2W9KoENKL1vRVp7zw1er",
+      "created_at": "2026-12-07T01:10:11Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1639.9490617256,
+      "fdv_usd": 2096.148986,
+      "tx_h24": {
+        "buys": 4,
+        "sells": 1,
+        "buyers": 4,
+        "sellers": 1,
+        "unique_traders": 4
+      },
+      "vol_h24_usd": 277.7185214425
+    },
+    {
+      "pool": "solana_EMANRR8MYsvLYu71T5HY3xaHHn7g2o8CpNZhzJu3kKRs",
+      "name": "SAGI / SOL",
+      "address": "EMANRR8MYsvLYu71T5HY3xaHHn7g2o8CpNZhzJu3kKRs",
+      "created_at": "2026-12-07T01:10:04Z",
+      "dex": "pump-fun",
+      "reserve_usd": 38.016,
+      "fdv_usd": 146.20960358,
+      "tx_h24": {
+        "buys": 95,
+        "sells": 90,
+        "buyers": 16,
+        "sellers": 16,
+        "unique_traders": 17
+      },
+      "vol_h24_usd": 457.7660153279
+    },
+    {
+      "pool": "solana_B9xT6sZNtTyzNWXUV2ydcHrCVsySyPrGpnmrBh3tL3YS",
+      "name": "MCH / SOL",
+      "address": "B9xT6sZNtTyzNWXUV2ydcHrCVsySyPrGpnmrBh3tL3YS",
+      "created_at": "2026-12-07T01:10:03Z",
+      "dex": "pump-fun",
+      "reserve_usd": 2246.2641,
+      "fdv_usd": 5832.396356,
+      "tx_h24": {
+        "buys": 3,
+        "sells": 1,
+        "buyers": 2,
+        "sellers": 1,
+        "unique_traders": 2
+      },
+      "vol_h24_usd": 250.7884867465
+    },
+    {
+      "pool": "solana_62HYG1uhX9PdDdVsKXWNvHxZh3Y1mc3fCyKxpGxv4zgH",
+      "name": "BTC / SOL",
+      "address": "62HYG1uhX9PdDdVsKXWNvHxZh3Y1mc3fCyKxpGxv4zgH",
+      "created_at": "2026-12-07T01:10:03Z",
+      "dex": "meteora-dbc",
+      "reserve_usd": 23703.5564,
+      "fdv_usd": 23864.4,
+      "tx_h24": {
+        "buys": 6,
+        "sells": 2,
+        "buyers": 6,
+        "sellers": 2,
+        "unique_traders": 7
+      },
+      "vol_h24_usd": 780.4638358778
+    },
+    {
+      "pool": "solana_LMuMSn6yUEX1DEjm1WAMVMM91bXfTWUtzdiURTPxMLb",
+      "name": "BITCOINER / SOL",
+      "address": "LMuMSn6yUEX1DEjm1WAMVMM91bXfTWUtzdiURTPxMLb",
+      "created_at": "2026-12-07T01:10:03Z",
+      "dex": "meteora-damm-v2",
+      "reserve_usd": 0.3219,
+      "fdv_usd": 999.5389408,
+      "tx_h24": {
+        "buys": 30,
+        "sells": 14,
+        "buyers": 19,
+        "sellers": 12,
+        "unique_traders": 27
+      },
+      "vol_h24_usd": 2.6676577637
+    },
+    {
+      "pool": "solana_88csMsqYmt1yTT8ZVPDtHXsdPL7dhiPFwFEC7zBdwcFY",
+      "name": "BITCOINER / SOL",
+      "address": "88csMsqYmt1yTT8ZVPDtHXsdPL7dhiPFwFEC7zBdwcFY",
+      "created_at": "2026-12-07T01:10:03Z",
+      "dex": "meteora-dbc",
+      "reserve_usd": 0.0,
+      "fdv_usd": 0.1515203549,
+      "tx_h24": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "unique_traders": 1
+      },
+      "vol_h24_usd": 0.03015288414
+    },
+    {
+      "pool": "solana_EvWjRQo3aSyYkYu7hRK3sQKqRVPTq51R3jZneLR2U4Cb",
+      "name": "$GOAT / SOL",
+      "address": "EvWjRQo3aSyYkYu7hRK3sQKqRVPTq51R3jZneLR2U4Cb",
+      "created_at": "2026-12-07T01:09:53Z",
+      "dex": "pump-fun",
+      "reserve_usd": 197.1292,
+      "fdv_usd": 426.5483042,
+      "tx_h24": {
+        "buys": 19,
+        "sells": 24,
+        "buyers": 8,
+        "sellers": 9,
+        "unique_traders": 9
+      },
+      "vol_h24_usd": 378.5707221396
+    },
+    {
+      "pool": "solana_CWLHy9kv9nBSXLsQQ3yJr7KPgFQybYLDSc4Nm7Mm13Qo",
+      "name": "chuchu / SOL",
+      "address": "CWLHy9kv9nBSXLsQQ3yJr7KPgFQybYLDSc4Nm7Mm13Qo",
+      "created_at": "2026-12-07T01:09:28Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1421.829,
+      "fdv_usd": 1778.321815,
+      "tx_h24": {
+        "buys": 25,
+        "sells": 18,
+        "buyers": 22,
+        "sellers": 17,
+        "unique_traders": 22
+      },
+      "vol_h24_usd": 2412.6646632091
+    },
+    {
+      "pool": "solana_2Y74Vg5VtSThBvwVvFyfnTN7Jprtakrow4VsE8F53Pbg",
+      "name": "TRASH / DJT",
+      "address": "2Y74Vg5VtSThBvwVvFyfnTN7Jprtakrow4VsE8F53Pbg",
+      "created_at": "2026-12-07T01:09:24Z",
+      "dex": "pump-fun",
+      "reserve_usd": 2212.376,
+      "fdv_usd": 2886.203192,
+      "tx_h24": {
+        "buys": 4,
+        "sells": 8,
+        "buyers": 2,
+        "sellers": 4,
+        "unique_traders": 4
+      },
+      "vol_h24_usd": 1652.5520229034
+    },
+    {
+      "pool": "solana_HhPjqA1KWHNAXy3i5QcPb5pWPh8cbU1maqYGwCecwmkH",
+      "name": "MCH / SOL",
+      "address": "HhPjqA1KWHNAXy3i5QcPb5pWPh8cbU1maqYGwCecwmkH",
+      "created_at": "2026-12-07T01:09:21Z",
+      "dex": "pump-fun",
+      "reserve_usd": 688.7079,
+      "fdv_usd": 1719.8180052,
+      "tx_h24": {
+        "buys": 16,
+        "sells": 16,
+        "buyers": 6,
+        "sellers": 6,
+        "unique_traders": 6
+      },
+      "vol_h24_usd": 357.5883057385
+    },
+    {
+      "pool": "solana_9VDRZRz9m24fQEcDR4MMBgu1XEZwBwpMwCRDiAE8FYoL",
+      "name": "bamboza / SOL",
+      "address": "9VDRZRz9m24fQEcDR4MMBgu1XEZwBwpMwCRDiAE8FYoL",
+      "created_at": "2026-12-07T01:09:20Z",
+      "dex": "pump-fun",
+      "reserve_usd": 8.0718,
+      "fdv_usd": 17.559780366,
+      "tx_h24": {
+        "buys": 64,
+        "sells": 62,
+        "buyers": 14,
+        "sellers": 9,
+        "unique_traders": 14
+      },
+      "vol_h24_usd": 239.4894004348
+    },
+    {
+      "pool": "solana_A2TNZFprWh8LurMtsxT4gb4sT19hhWMpBAMeA482Wk6L",
+      "name": "sol / SOL",
+      "address": "A2TNZFprWh8LurMtsxT4gb4sT19hhWMpBAMeA482Wk6L",
+      "created_at": "2026-12-07T01:09:20Z",
+      "dex": "pump-fun",
+      "reserve_usd": 2749.8176,
+      "fdv_usd": 6953.08904,
+      "tx_h24": {
+        "buys": 6,
+        "sells": 3,
+        "buyers": 3,
+        "sellers": 2,
+        "unique_traders": 3
+      },
+      "vol_h24_usd": 43.555888167
+    },
+    {
+      "pool": "solana_zUGzByfiqEcBY8EMqq9oxYub1qQ4cRDrQzkWcLFxBuK",
+      "name": "BITCOINER / SOL",
+      "address": "zUGzByfiqEcBY8EMqq9oxYub1qQ4cRDrQzkWcLFxBuK",
+      "created_at": "2026-12-07T01:09:19Z",
+      "dex": "meteora-dlmm-pro",
+      "reserve_usd": 36.843,
+      "fdv_usd": 444277.364331892,
+      "tx_h24": {
+        "buys": 139,
+        "sells": 163,
+        "buyers": 82,
+        "sellers": 91,
+        "unique_traders": 141
+      },
+      "vol_h24_usd": 11492.9391833577
+    },
+    {
+      "pool": "solana_GNs3JekD4btdZGb4vFcWRnamgHR7WjmH79ciKfP3YWm7",
+      "name": "ADC / WBTC",
+      "address": "GNs3JekD4btdZGb4vFcWRnamgHR7WjmH79ciKfP3YWm7",
+      "created_at": "2026-12-07T01:09:16Z",
+      "dex": "pump-fun",
+      "reserve_usd": 2140.5243,
+      "fdv_usd": 2694.645625,
+      "tx_h24": {
+        "buys": 45,
+        "sells": 23,
+        "buyers": 14,
+        "sellers": 13,
+        "unique_traders": 15
+      },
+      "vol_h24_usd": 1386.1035984317
+    },
+    {
+      "pool": "solana_FiVisSpMsVYiaXNRMvrLRqGv1E1UsvQ98zUCc2NZYSY1",
+      "name": "TRASH / DJT",
+      "address": "FiVisSpMsVYiaXNRMvrLRqGv1E1UsvQ98zUCc2NZYSY1",
+      "created_at": "2026-12-07T01:09:15Z",
+      "dex": "pump-fun",
+      "reserve_usd": 2470.2748,
+      "fdv_usd": 3123.127243,
+      "tx_h24": {
+        "buys": 17,
+        "sells": 18,
+        "buyers": 13,
+        "sellers": 10,
+        "unique_traders": 13
+      },
+      "vol_h24_usd": 1713.8406177992
+    },
+    {
+      "pool": "solana_CzQthwm8STsPrHK8AaiVQgEJkGm25qGzASzbSVS9ZXHN",
+      "name": "TRASH / DJT",
+      "address": "CzQthwm8STsPrHK8AaiVQgEJkGm25qGzASzbSVS9ZXHN",
+      "created_at": "2026-12-07T01:09:15Z",
+      "dex": "pump-fun",
+      "reserve_usd": 2214.4096,
+      "fdv_usd": 2793.215936,
+      "tx_h24": {
+        "buys": 6,
+        "sells": 13,
+        "buyers": 5,
+        "sellers": 6,
+        "unique_traders": 6
+      },
+      "vol_h24_usd": 2271.9223817313
+    },
+    {
+      "pool": "solana_9VqU2sGMk96X9reW6vt7cd3vx2d86S2eY4K6hFZE6sEV",
+      "name": "TI / DJT",
+      "address": "9VqU2sGMk96X9reW6vt7cd3vx2d86S2eY4K6hFZE6sEV",
+      "created_at": "2026-12-07T01:09:15Z",
+      "dex": "pump-fun",
+      "reserve_usd": 2199.6373,
+      "fdv_usd": 2772.723383,
+      "tx_h24": {
+        "buys": 3,
+        "sells": 4,
+        "buyers": 3,
+        "sellers": 3,
+        "unique_traders": 3
+      },
+      "vol_h24_usd": 1848.9669805301
+    },
+    {
+      "pool": "solana_DtCN7G9erwRXhB5PnnhzmXXHJfk4mubrRjhcLrFqkk75",
+      "name": "TRASH / SOL",
+      "address": "DtCN7G9erwRXhB5PnnhzmXXHJfk4mubrRjhcLrFqkk75",
+      "created_at": "2026-12-07T01:09:14Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1613.7099,
+      "fdv_usd": 1756.907472,
+      "tx_h24": {
+        "buys": 3,
+        "sells": 4,
+        "buyers": 3,
+        "sellers": 3,
+        "unique_traders": 3
+      },
+      "vol_h24_usd": 606.8991998632
+    },
+    {
+      "pool": "solana_27Aq7itHZ3DG2DXivJp7rRMAbho1TpFTubzaBUHQ15ZC",
+      "name": "STRK / SOL",
+      "address": "27Aq7itHZ3DG2DXivJp7rRMAbho1TpFTubzaBUHQ15ZC",
+      "created_at": "2026-12-07T01:09:14Z",
+      "dex": "pumpswap",
+      "reserve_usd": 23174.5057,
+      "fdv_usd": 13358.89027,
+      "tx_h24": {
+        "buys": 516,
+        "sells": 113,
+        "buyers": 462,
+        "sellers": 55,
+        "unique_traders": 465
+      },
+      "vol_h24_usd": 15533.6891783996
+    },
+    {
+      "pool": "solana_D3YkrWHvPj5atTNKaMw1DuYBkStunxAGzbvrS1XDZDS1",
+      "name": "BITCOINER / WBTC",
+      "address": "D3YkrWHvPj5atTNKaMw1DuYBkStunxAGzbvrS1XDZDS1",
+      "created_at": "2026-12-07T01:09:12Z",
+      "dex": "pump-fun",
+      "reserve_usd": 2111.75382513301,
+      "fdv_usd": 2662.657123,
+      "tx_h24": {
+        "buys": 1,
+        "sells": 1,
+        "buyers": 1,
+        "sellers": 1,
+        "unique_traders": 1
+      },
+      "vol_h24_usd": 1.1953563869
+    },
+    {
+      "pool": "solana_CfCLQAhSSHs42ZUAHN5pgRqrRq86NwEVZTiqH1SrbA3s",
+      "name": "sol / SOL",
+      "address": "CfCLQAhSSHs42ZUAHN5pgRqrRq86NwEVZTiqH1SrbA3s",
+      "created_at": "2026-12-07T01:09:11Z",
+      "dex": "pump-fun",
+      "reserve_usd": 116.5812,
+      "fdv_usd": 285.5852458,
+      "tx_h24": {
+        "buys": 32,
+        "sells": 33,
+        "buyers": 3,
+        "sellers": 3,
+        "unique_traders": 3
+      },
+      "vol_h24_usd": 149.9250082279
+    },
+    {
+      "pool": "solana_3owNh1BqoTcAipDu5ppfnZkjdrTM8ySemFqvMXJrwBC9",
+      "name": "BITGOIN / BITCOINER",
+      "address": "3owNh1BqoTcAipDu5ppfnZkjdrTM8ySemFqvMXJrwBC9",
+      "created_at": "2026-12-07T01:09:09Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1693.24394089439,
+      "fdv_usd": 2134.969034,
+      "tx_h24": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "unique_traders": 1
+      },
+      "vol_h24_usd": 0.07234623171
+    },
+    {
+      "pool": "solana_9fzWxt7eXyE2dz4AsEzeB2VXrtB1wbEnqtDK1i6UAneC",
+      "name": "COOKED / SOL",
+      "address": "9fzWxt7eXyE2dz4AsEzeB2VXrtB1wbEnqtDK1i6UAneC",
+      "created_at": "2026-12-07T01:09:06Z",
+      "dex": "pump-fun",
+      "reserve_usd": 923.0197,
+      "fdv_usd": 2509.813504,
+      "tx_h24": {
+        "buys": 18,
+        "sells": 15,
+        "buyers": 5,
+        "sellers": 5,
+        "unique_traders": 5
+      },
+      "vol_h24_usd": 1257.4062291504
+    },
+    {
+      "pool": "solana_BWH4BY68AstziobfkV2zYzzHjX2wfJ27bRfLmHJB2teL",
+      "name": "FOMOCAT / SOL",
+      "address": "BWH4BY68AstziobfkV2zYzzHjX2wfJ27bRfLmHJB2teL",
+      "created_at": "2026-12-07T01:09:04Z",
+      "dex": "pump-fun",
+      "reserve_usd": 17.6714,
+      "fdv_usd": 29.63153624,
+      "tx_h24": {
+        "buys": 37,
+        "sells": 35,
+        "buyers": 8,
+        "sellers": 7,
+        "unique_traders": 9
+      },
+      "vol_h24_usd": 236.2410716272
+    },
+    {
+      "pool": "solana_DEXPGwz5yQ42Hkpw2wrUTQnvpFwrpyAH3XaEsxPvRvyy",
+      "name": "BITCOINER / WBTC",
+      "address": "DEXPGwz5yQ42Hkpw2wrUTQnvpFwrpyAH3XaEsxPvRvyy",
+      "created_at": "2026-12-07T01:09:03Z",
+      "dex": "pump-fun",
+      "reserve_usd": 2108.374,
+      "fdv_usd": 2659.071558,
+      "tx_h24": {
+        "buys": 1,
+        "sells": 1,
+        "buyers": 1,
+        "sellers": 1,
+        "unique_traders": 1
+      },
+      "vol_h24_usd": 1.1935547427
+    },
+    {
+      "pool": "solana_2sbRsv6NpoLRVzNQ9VFx3NQjdBwgQfGPP5kLYMoJzaBn",
+      "name": "SAGI / SOL",
+      "address": "2sbRsv6NpoLRVzNQ9VFx3NQjdBwgQfGPP5kLYMoJzaBn",
+      "created_at": "2026-12-07T01:09:03Z",
+      "dex": "pump-fun",
+      "reserve_usd": 28.508,
+      "fdv_usd": 77.1832153,
+      "tx_h24": {
+        "buys": 24,
+        "sells": 31,
+        "buyers": 7,
+        "sellers": 7,
+        "unique_traders": 8
+      },
+      "vol_h24_usd": 137.8216590238
+    },
+    {
+      "pool": "solana_EF43HBafVn7nGz6KrJRAoru248S1BEzUNLcpF2bNcAzu",
+      "name": "34% / SOL",
+      "address": "EF43HBafVn7nGz6KrJRAoru248S1BEzUNLcpF2bNcAzu",
+      "created_at": "2026-12-07T01:09:02Z",
+      "dex": "pump-fun",
+      "reserve_usd": 1482.3901,
+      "fdv_usd": 3791.049146,
+      "tx_h24": {
+        "buys": 5,
+        "sells": 5,
+        "buyers": 3,
+        "sellers": 2,
+        "unique_traders": 3
+      },
+      "vol_h24_usd": 227.0848675541
+    }
+  ]
+}

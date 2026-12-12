@@ -50,6 +50,21 @@
   <div class="fstep"><div class="n" id="flisted">—</div><div class="t">reached a CoinGecko listing (0.008%)</div></div>
 </div>
 
+<h2>True 7-day survival, no listing filter (measured 12 Dec)</h2>
+<p class="sub">Every pool in our own 5 Dec snapshot (created 01:07–01:14 UTC, n=139), re-checked pool-by-pool exactly 7 days later on 12 Dec. No CoinGecko-listing filter, no lag. The 4 Dec cohort (n=323, ~7.8 days old when measured) is shown as supporting evidence.</p>
+<div class="grid">
+  <div class="card"><div class="big good">63.3%</div><div class="lbl">of the 5 Dec cohort still hold &gt; $100 reserve after exactly 7 days (88 of 139)</div></div>
+  <div class="card"><div class="big good">53.2%</div><div class="lbl">still hold &gt; $1,000 reserve (74 of 139)</div></div>
+  <div class="card"><div class="big">$1,240</div><div class="lbl">median reserve now, vs $1,297 median at birth (median pool kept ~101% of its birth reserve)</div></div>
+  <div class="card"><div class="big bad">25.9%</div><div class="lbl">are dead by reserve (&lt; $1; 36 of 139). None returned 404 — every pool was still findable</div></div>
+</div>
+<table>
+  <tr><th>Cohort (all launches, no listing filter)</th><th class="num">Age when measured</th><th class="num">n</th><th class="num">&gt; $100</th><th class="num">&gt; $1,000</th><th class="num">Dead (&lt; $1)</th><th class="num">Median reserve: birth → now</th></tr>
+  <tr><td>5 Dec 2026 (headline)</td><td class="num">exactly 7 days</td><td class="num">139</td><td class="num">63.3%</td><td class="num">53.2%</td><td class="num">25.9%</td><td class="num">$1,297 → $1,240</td></tr>
+  <tr><td>4 Dec 2026 (supporting)</td><td class="num">~7.8 days</td><td class="num">323</td><td class="num">69.7%</td><td class="num">59.1%</td><td class="num">19.8%</td><td class="num">$1,506 → $1,307</td></tr>
+</table>
+<p class="sub">Read this carefully: reserve survival is not price survival. Most of these pools are pump.fun bonding curves (103 of 139 in the headline cohort; 80.6% of those still hold &gt; $100), where reserve can sit parked even if trading has stopped — so a pool can be “liquid” on paper and economically dead. This is also a same-pool measurement: if a token's liquidity migrated to a new pool, the original pool reads as drained, which pushes the rate down. Pools that could not be found (404) would count as dead; in both cohorts there were none. Raw data: <code>data/cohort_7d_true_2026-12-05.json</code>, <code>data/cohort_7d_true_2026-12-04.json</code>; reproduce with <code>python3 measure_7d.py --date 2026-12-05</code>.</p>
+
 <h2>Listed tokens don't die — they bleed</h2>
 <div class="grid">
   <div class="card"><div class="big good" id="s100">—</div><div class="lbl">of listed November launches still hold &gt; $1,000 of liquidity (n=<span id="nall">—</span>)</div></div>
@@ -87,8 +102,8 @@
 <p><b>What counts as "surviving".</b> A token survives if its largest Solana pool still holds real liquidity now: &gt; $100 (any real liquidity) or &gt; $1,000 (meaningful liquidity). Reserve &lt; $1 counts as dead.</p>
 <p><b>Cohorts.</b> Every CoinGecko-listed Solana token was checked through the CoinGecko Pro API onchain endpoint (<code>/onchain/networks/solana/tokens/{address}/pools</code>). A token belongs to a cohort when its first Solana pool was created in that launch window: ~7-day cohort 20–30 Nov 2026 (n=17), ~30-day cohort 1–10 Nov 2026 (n=33). Liquidity is measured on 5 Dec 2026. Windows are wider than exactly 7/30 days because CoinGecko listing lags launch by days, so tokens launched in the last few days are mostly not listed yet.</p>
 <p><b>Honest bias note.</b> This sample is CoinGecko-listed tokens only, and listing is a filter: a token has to gain traction to get listed, so 100% survival among the listed is expected, not a surprise — the real filter is the funnel above (0.008% get listed at all). The honest signal is what happens <i>after</i> listing: the typical listed token has lost ~95% from its peak, and the month-old cohort holds less reserve than the week-old one. Tokenized stocks, ETFs, stablecoins and basket tokens are excluded — this study tracks permissionless launchpad listings.</p>
-<p><b>What's next.</b> Our own daily snapshots (running since 4 Dec) give a true 7-day cohort from real launch data on 11 Dec — no listing filter, no lag. This page will show it when it lands.</p>
-<p><b>Reproduce it.</b> <code>cohort_scan.py</code> (Pro API, needs <code>COINGECKO_API_KEY</code>) rebuilds the cohort data; <code>collect.py</code> (free GeckoTerminal feed, no key) refreshes the live baseline. See the README.</p>
+<p><b>True 7-day cohort (landed 12 Dec).</b> Our own daily snapshots (running since 4 Dec) gave the unfiltered measurement promised here: the 5 Dec cohort measured exactly 7 days later shows 63.3% of pools still holding &gt; $100 and 53.2% holding &gt; $1,000, with median reserve $1,240 vs $1,297 at birth — see the section above for the full table and caveats (parked bonding-curve reserve, same-pool measurement, 404 = dead, none found).</p>
+<p><b>Reproduce it.</b> <code>cohort_scan.py</code> (Pro API, needs <code>COINGECKO_API_KEY</code>) rebuilds the listed-cohort data; <code>collect.py</code> (free GeckoTerminal feed, no key) refreshes the live baseline; <code>measure_7d.py --date YYYY-MM-DD</code> re-measures a snapshot cohort pool-by-pool. See the README.</p>
 </div>
 
 <p class="attr">Data: <a href="https://www.coingecko.com/">CoinGecko</a> API (Pro, Analyst plan) and <a href="https://www.geckoterminal.com/">GeckoTerminal</a> onchain data. Prices and liquidity in USD. Built for the CoinGecko Long Tail hackathon on <a href="https://superteam.fun/earn/hackathon/long-tail">Superteam Earn</a>.</p>

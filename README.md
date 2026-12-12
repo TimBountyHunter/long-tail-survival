@@ -7,7 +7,30 @@ own idea #1).
 **Live demo:** https://timbountyhunter.github.io/long-tail-survival/
 **Submission deadline:** 15 Dec 2026, 23:59 UTC (16 Dec 07:59 Beijing). Results 22 Dec.
 
-## Headline results (measured 5 Dec 2026)
+## True 7-day survival, no listing filter (measured 12 Dec 2026)
+
+Our own daily snapshots let us measure **all** launches, not just listed ones.
+Every pool in the 5 Dec snapshot (created 01:07–01:14 UTC, n=139) was
+re-checked pool-by-pool exactly 7 days later (12 Dec, GeckoTerminal pool
+endpoint, one address per call):
+
+- **63.3% still hold > $100 reserve** (88/139); **53.2% hold > $1,000** (74/139).
+- **25.9% are dead by reserve** (< $1; 36/139). No pool returned 404.
+- **Median reserve $1,240 now vs $1,297 at birth** (median pool kept ~101%
+  of its birth reserve).
+- Supporting cohort, 4 Dec (n=323, ~7.8 days old when measured): 69.7% > $100,
+  59.1% > $1,000, 19.8% dead, median reserve $1,506 → $1,307.
+
+Caveats, stated plainly: reserve survival is not price survival. Most pools
+are pump.fun bonding curves (103/139 headline; 80.6% of those still > $100),
+where reserve can sit parked after trading stops. This is a same-pool
+measurement — if liquidity migrated to a new pool, the original reads as
+drained, pushing the rate down. Unfindable pools (404) count as dead; there
+were none in either cohort. Raw data:
+`data/cohort_7d_true_2026-12-05.json`, `data/cohort_7d_true_2026-12-04.json`;
+reproduce with `python3 measure_7d.py --date 2026-12-05`.
+
+## Headline results (listed cohorts, measured 5 Dec 2026)
 
 - **The funnel is brutal:** ~19.4 new Solana pools per minute → ~838,000 launches
   in November → **70 reached a CoinGecko listing (0.008%)**.
@@ -34,6 +57,8 @@ Everything in this repo is new for the hackathon (started 4 Dec 2026):
   CoinGecko Pro API onchain endpoint and records each token's first Solana pool
   and current liquidity.
 - `analyze_cohorts.py` — builds the 7/30-day cohorts and `data/cohorts.json`.
+- `measure_7d.py` — re-measures one daily snapshot cohort pool-by-pool for the
+  true (unfiltered) 7-day survival rate; writes `data/cohort_7d_true_<date>.json`.
 - `index.html` — the static dashboard (no backend, no build step).
 - `data/` — the two Dec 4 snapshots, `latest.json`, and `cohorts.json`.
 
@@ -104,9 +129,9 @@ access form; the key is never committed (see `.gitignore`).
   permissionless launchpad listings.
 - **Reserve at launch is not observable retroactively**, so "then" is shown as
   price vs all-time high instead of reserve then vs now.
-- **Next:** our own daily snapshots (running since 4 Dec) give a true 7-day
-  cohort from real launch data on 11 Dec — no listing filter, no lag. The
-  dashboard will show it when it lands.
+- **True 7-day cohort (landed 12 Dec):** the unfiltered measurement is in the
+  section at the top of this README — 5 Dec cohort, exactly 7 days,
+  63.3% > $100 / 53.2% > $1,000, median reserve $1,297 → $1,240.
 
 ## API key — configured 2026-12-05
 

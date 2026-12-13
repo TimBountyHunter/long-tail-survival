@@ -50,8 +50,8 @@
   <div class="fstep"><div class="n" id="flisted">—</div><div class="t">reached a CoinGecko listing (0.008%)</div></div>
 </div>
 
-<h2>True 7-day survival, no listing filter (measured 12 Dec)</h2>
-<p class="sub">Every pool in our own 5 Dec snapshot (created 01:07–01:14 UTC, n=139), re-checked pool-by-pool exactly 7 days later on 12 Dec. No CoinGecko-listing filter, no lag. The 4 Dec cohort (n=323, ~7.8 days old when measured) is shown as supporting evidence.</p>
+<h2>True 7-day survival, no listing filter (measured 12–13 Dec)</h2>
+<p class="sub">Every pool in our own 5 Dec snapshot (created 01:07–01:14 UTC, n=139), re-checked pool-by-pool exactly 7 days later on 12 Dec. No CoinGecko-listing filter, no lag. The 6 Dec cohort (n=155) was measured the same way exactly 7 days later on 13 Dec; the 4 Dec cohort (n=323, ~7.8 days old when measured) is supporting evidence. Three cohorts in, &gt; $100 survival runs 63–83% and &gt; $1,000 runs 53–60%.</p>
 <div class="grid">
   <div class="card"><div class="big good">63.3%</div><div class="lbl">of the 5 Dec cohort still hold &gt; $100 reserve after exactly 7 days (88 of 139)</div></div>
   <div class="card"><div class="big good">53.2%</div><div class="lbl">still hold &gt; $1,000 reserve (74 of 139)</div></div>
@@ -61,9 +61,10 @@
 <table>
   <tr><th>Cohort (all launches, no listing filter)</th><th class="num">Age when measured</th><th class="num">n</th><th class="num">&gt; $100</th><th class="num">&gt; $1,000</th><th class="num">Dead (&lt; $1)</th><th class="num">Median reserve: birth → now</th></tr>
   <tr><td>5 Dec 2026 (headline)</td><td class="num">exactly 7 days</td><td class="num">139</td><td class="num">63.3%</td><td class="num">53.2%</td><td class="num">25.9%</td><td class="num">$1,297 → $1,240</td></tr>
+  <tr><td>6 Dec 2026</td><td class="num">exactly 7 days</td><td class="num">155</td><td class="num">82.6%</td><td class="num">60.0%</td><td class="num">6.5%</td><td class="num">$1,290 → $1,311</td></tr>
   <tr><td>4 Dec 2026 (supporting)</td><td class="num">~7.8 days</td><td class="num">323</td><td class="num">69.7%</td><td class="num">59.1%</td><td class="num">19.8%</td><td class="num">$1,506 → $1,307</td></tr>
 </table>
-<p class="sub">Read this carefully: reserve survival is not price survival. Most of these pools are pump.fun bonding curves (103 of 139 in the headline cohort; 80.6% of those still hold &gt; $100), where reserve can sit parked even if trading has stopped — so a pool can be “liquid” on paper and economically dead. This is also a same-pool measurement: if a token's liquidity migrated to a new pool, the original pool reads as drained, which pushes the rate down. Pools that could not be found (404) would count as dead; in both cohorts there were none. Raw data: <code>data/cohort_7d_true_2026-12-05.json</code>, <code>data/cohort_7d_true_2026-12-04.json</code>; reproduce with <code>python3 measure_7d.py --date 2026-12-05</code>.</p>
+<p class="sub">Read this carefully: reserve survival is not price survival. Most of these pools are pump.fun bonding curves (103 of 139 in the headline cohort; 80.6% of those still hold &gt; $100), where reserve can sit parked even if trading has stopped — so a pool can be “liquid” on paper and economically dead. This is also a same-pool measurement: if a token's liquidity migrated to a new pool, the original pool reads as drained, which pushes the rate down. Pools that could not be found (404) would count as dead; in all three cohorts there were none. Raw data: <code>data/cohort_7d_true_2026-12-05.json</code>, <code>data/cohort_7d_true_2026-12-06.json</code>, <code>data/cohort_7d_true_2026-12-04.json</code>; reproduce with <code>python3 measure_7d.py --date 2026-12-05</code>.</p>
 
 <h2>Listed tokens don't die — they bleed</h2>
 <div class="grid">

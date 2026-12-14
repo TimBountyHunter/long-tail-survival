@@ -7,7 +7,7 @@ own idea #1).
 **Live demo:** https://timbountyhunter.github.io/long-tail-survival/
 **Submission deadline:** 15 Dec 2026, 23:59 UTC (16 Dec 07:59 Beijing). Results 22 Dec.
 
-## True 7-day survival, no listing filter (measured 12–13 Dec 2026)
+## True 7-day survival, no listing filter (measured 12–14 Dec 2026)
 
 Our own daily snapshots let us measure **all** launches, not just listed ones.
 Every pool in the 5 Dec snapshot (created 01:07–01:14 UTC, n=139) was
@@ -21,10 +21,13 @@ endpoint, one address per call):
 - Second exact-7-day cohort, 6 Dec (n=155, measured 13 Dec): **82.6% > $100**
   (128/155), **60.0% > $1,000** (93/155), 6.5% dead, median reserve
   $1,290 → $1,311. No pool returned 404.
+- Third exact-7-day cohort, 7 Dec (n=143, measured 14 Dec): **74.8% > $100**
+  (107/143), **60.8% > $1,000** (87/143), 14.0% dead, median reserve
+  $1,430 → $1,332. No pool returned 404.
 - Supporting cohort, 4 Dec (n=323, ~7.8 days old when measured): 69.7% > $100,
   59.1% > $1,000, 19.8% dead, median reserve $1,506 → $1,307.
-- Across the three cohorts, > $100 survival runs 63–83% and > $1,000 runs
-  53–60% — day-to-day launch mix matters more than any single day's rate.
+- Across the four cohorts, > $100 survival runs 63–83% and > $1,000 runs
+  53–61% — day-to-day launch mix matters more than any single day's rate.
 
 Caveats, stated plainly: reserve survival is not price survival. Most pools
 are pump.fun bonding curves (103/139 headline; 80.6% of those still > $100),
@@ -33,7 +36,7 @@ measurement — if liquidity migrated to a new pool, the original reads as
 drained, pushing the rate down. Unfindable pools (404) count as dead; there
 were none in any cohort. Raw data:
 `data/cohort_7d_true_2026-12-05.json`, `data/cohort_7d_true_2026-12-06.json`,
-`data/cohort_7d_true_2026-12-04.json`;
+`data/cohort_7d_true_2026-12-07.json`, `data/cohort_7d_true_2026-12-04.json`;
 reproduce with `python3 measure_7d.py --date 2026-12-05`.
 
 ## Headline results (listed cohorts, measured 5 Dec 2026)

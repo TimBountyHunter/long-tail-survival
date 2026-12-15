@@ -7,7 +7,7 @@ own idea #1).
 **Live demo:** https://timbountyhunter.github.io/long-tail-survival/
 **Submission deadline:** 15 Dec 2026, 23:59 UTC (16 Dec 07:59 Beijing). Results 22 Dec.
 
-## True 7-day survival, no listing filter (measured 12–14 Dec 2026)
+## True 7-day survival, no listing filter (measured 12–15 Dec 2026)
 
 Our own daily snapshots let us measure **all** launches, not just listed ones.
 Every pool in the 5 Dec snapshot (created 01:07–01:14 UTC, n=139) was
@@ -24,9 +24,12 @@ endpoint, one address per call):
 - Third exact-7-day cohort, 7 Dec (n=143, measured 14 Dec): **74.8% > $100**
   (107/143), **60.8% > $1,000** (87/143), 14.0% dead, median reserve
   $1,430 → $1,332. No pool returned 404.
+- Fourth exact-7-day cohort, 8 Dec (n=155, measured 15 Dec): **76.8% > $100**
+  (119/155), **54.2% > $1,000** (84/155), 12.3% dead, median reserve
+  $1,360 → $1,275. No pool returned 404.
 - Supporting cohort, 4 Dec (n=323, ~7.8 days old when measured): 69.7% > $100,
   59.1% > $1,000, 19.8% dead, median reserve $1,506 → $1,307.
-- Across the four cohorts, > $100 survival runs 63–83% and > $1,000 runs
+- Across the five cohorts, > $100 survival runs 63–83% and > $1,000 runs
   53–61% — day-to-day launch mix matters more than any single day's rate.
 
 Caveats, stated plainly: reserve survival is not price survival. Most pools
